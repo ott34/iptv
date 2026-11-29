@@ -161,7 +161,25 @@ Each workflow includes its own set of scripts that can be run either manually or
 
 ### Publishing setup
 
-In **ott34/iptv → Settings → Secrets and variables → Actions**, add `OTT34_PUBLISH_TOKEN`: a fine-grained personal access token owned by `ott34`, scoped to **ott34/ott34.github.io**, with **Contents: Read and write**. The source workflow uses its own `GITHUB_TOKEN` for changes to `ott34/iptv`; the destination token is used only to publish the website folder. The old `APP_ID` and `APP_PRIVATE_KEY` secrets are no longer used.
+Create a GitHub App owned by `ott34` through **Account Settings → Developer settings → GitHub Apps → New GitHub App**:
+
+1. Use a unique name such as `ott34-iptv-publisher` and homepage `https://github.com/ott34/iptv`.
+2. Disable **Webhooks → Active**. Callback URLs and user authorization are not needed.
+3. Set **Repository permissions → Contents** to **Read and write**. Keep other permissions at their defaults.
+4. Choose **Only on this account** for installation, then create the App.
+5. Open **Install App**, install it on `ott34`, and choose **Only select repositories → ott34.github.io**.
+6. Copy the App's **Client ID** (not its numeric App ID). Generate a private key under **Credentials → Key pairs → New key** and keep the downloaded PEM file private.
+
+In **ott34/iptv → Settings → Secrets and variables → Actions**, configure:
+
+| Tab | Name | Value |
+| --- | --- | --- |
+| Variables | `APP_CLIENT_ID` | The App's Client ID |
+| Secrets | `APP_PRIVATE_KEY` | The complete downloaded PEM file contents, including BEGIN/END lines |
+
+The private key must be stored as a repository secret even for GitHub App authentication. If GitHub cannot save secrets, that problem must be resolved before this workflow can publish. Never commit the PEM file or store it in a variable.
+
+The source workflow uses its own `GITHUB_TOKEN` for changes to `ott34/iptv`. Immediately before deployment, `actions/create-github-app-token` creates a short-lived installation token scoped to **ott34/ott34.github.io**, with **Contents: write**. The token is revoked when the job finishes. `OTT34_PUBLISH_TOKEN` and the old numeric `APP_ID` are no longer used. See the [GitHub App token action](https://github.com/actions/create-github-app-token) and [GitHub App registration instructions](https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app).
 
 Enable Actions in the fork and commit/push the workflow and source changes to `master`. Use **Actions → update → Run workflow** for a manual release. Keep the website's Pages source on `main` at the repository root. Published files include:
 
