@@ -3,6 +3,7 @@ import argparse
 import collections
 import concurrent.futures
 import datetime
+import http.client
 import json
 import pathlib
 import random
@@ -93,7 +94,7 @@ def probe(entry, timeout, decode_timeout):
         return 'playlist_nesting_limit'
     except urllib.error.HTTPError as error:
         return 'http_' + str(error.code)
-    except (OSError, ValueError) as error:
+    except (OSError, ValueError, http.client.HTTPException) as error:
         return type(error).__name__
 
 
