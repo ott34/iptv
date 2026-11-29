@@ -27,7 +27,21 @@ export class PlaylistParser {
     const streams = new Collection()
 
     const content = await this.storage.load(filepath)
-    const parsed: parser.Playlist = parser.parse(content)
+    // The parser dependency validates URLs as HTTP/FTP and can discard RTMP
+    // entries, including their metadata. Restore these URLs after parsing.
+    const protocolURLs = new Map<string, string>()
+    const parsableContent = content
+      .split('\n')
+      .map((line, index) => {
+        const url = line.trim()
+        if (!/^(rtmp|rtmps|rtsp|rtsps|srt|udp|rtp):\/\//i.test(url)) return line
+
+        const placeholder = `https://playlist-parser.invalid/${index}`
+        protocolURLs.set(placeholder, url)
+        return placeholder
+      })
+      .join('\n')
+    const parsed: parser.Playlist = parser.parse(parsableContent)
 
     parsed.items.forEach((item: parser.PlaylistItem) => {
       const { name, label, quality } = parseTitle(item.name)
@@ -38,7 +52,7 @@ export class PlaylistParser {
         quality,
         filepath,
         line: item.line,
-        url: item.url,
+        url: protocolURLs.get(item.url) || item.url,
         httpReferrer: item.http.referrer,
         userAgent: item.http['user-agent'],
         timeshift: item.tvg.shift

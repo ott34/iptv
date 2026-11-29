@@ -3,9 +3,8 @@ import { PlaylistParser } from '../../core'
 import { Channel, Stream, Blocked } from '../../models'
 import { program } from 'commander'
 import chalk from 'chalk'
-import { transliterate } from 'transliteration'
-import _ from 'lodash'
 import { DATA_DIR, STREAMS_DIR } from '../../constants'
+import { generateChannelId } from '../../core/channelId'
 
 program.argument('[filepath]', 'Path to file to validate').parse(process.argv)
 
@@ -18,7 +17,7 @@ type LogItem = {
 async function main() {
   const logger = new Logger()
 
-  logger.info(`loading blocklist...`)
+  logger.info('loading blocklist...')
   const dataStorage = new Storage(DATA_DIR)
   const channelsContent = await dataStorage.json('channels.json')
   const channels = new Collection(channelsContent).map(data => new Channel(data))
@@ -37,7 +36,7 @@ async function main() {
 
   let errors = new Collection()
   let warnings = new Collection()
-  let groupedStreams = streams.groupBy((stream: Stream) => stream.filepath)
+  const groupedStreams = streams.groupBy((stream: Stream) => stream.filepath)
   for (const filepath of groupedStreams.keys()) {
     const streams = groupedStreams.get(filepath)
     if (!streams) continue
@@ -114,17 +113,3 @@ async function main() {
 }
 
 main()
-
-function generateChannelId(name: string, code: string) {
-  if (!name || !code) return ''
-
-  name = name.replace(/ *\([^)]*\) */g, '')
-  name = name.replace(/ *\[[^)]*\] */g, '')
-  name = name.replace(/\+/gi, 'Plus')
-  name = name.replace(/[^a-z\d]+/gi, '')
-  name = name.trim()
-  name = transliterate(name)
-  code = code.toLowerCase()
-
-  return `${name}.${code}`
-}

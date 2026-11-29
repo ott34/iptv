@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="NTV.ru",НТВ +1 (576p)
+https://cdn.ntv.ru/ntv1/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.ru",НТВ +4 (576p)
+https://cdn.ntv.ru/ntv4/playlist.m3u8
+#EXTINF:-1 tvg-id="NTVStyle.ru",НТВ Стиль (576p)
+https://cdn.ntv.ru/th_style/playlist.m3u8

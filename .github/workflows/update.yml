@@ -1,82 +1,84 @@
 name: update
 on:
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - 'streams/**'
+      - 'scripts/**'
+      - '.readme/**'
+      - '.github/workflows/update.yml'
+      - 'package*.json'
   schedule:
     - cron: '0 0 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: ott34-iptv-maintenance
+  cancel-in-progress: false
 jobs:
   main:
+    if: github.repository == 'ott34/iptv' && github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v3
-      - uses: tibdex/github-app-token@v1.8.2
+      - uses: actions/checkout@v4
+      - name: check publishing credential
         if: ${{ !env.ACT }}
-        id: create-app-token
-        with:
-          app_id: ${{ secrets.APP_ID }}
-          private_key: ${{ secrets.APP_PRIVATE_KEY }}
-      - uses: actions/checkout@v3
-        if: ${{ !env.ACT }}
-        with:
-          token: ${{ steps.create-app-token.outputs.token }}
-      - name: setup git
+        env:
+          OTT34_PUBLISH_TOKEN: ${{ secrets.OTT34_PUBLISH_TOKEN }}
         run: |
-          git config user.name "iptv-bot[bot]"
-          git config user.email "84861620+iptv-bot[bot]@users.noreply.github.com"
-      - uses: actions/setup-node@v3
-        if: ${{ !env.ACT }}
+          if [ -z "$OTT34_PUBLISH_TOKEN" ]; then
+            echo '::error::Set OTT34_PUBLISH_TOKEN with Contents read/write access to ott34/ott34.github.io.'
+            exit 1
+          fi
+      - uses: actions/setup-node@v4
         with:
           node-version: 18
-          cache: 'npm'
+          cache: npm
       - name: install dependencies
-        run: npm install
-      - name: update internal playlists
-        run: npm run playlist:update --silent >> $GITHUB_OUTPUT
-        id: playlist-update
-      - name: check internal playlists
+        run: npm ci --ignore-scripts
+      - name: install stream decoder
         run: |
-          npm run playlist:lint
-          npm run playlist:validate
-      - name: generate public playlists
-        run: npm run playlist:generate
-      - name: generate .api/streams.json
-        run: npm run api:generate
-      - name: update readme.md
-        run: npm run readme:update
-      - run: git status
-      - name: commit changes to /streams
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: load channel metadata
+        run: npm run api:load
+      - name: run tests
         run: |
-          git add streams
-          git status
-          git commit --allow-empty -m "[Bot] Update /streams" -m "Committed by [iptv-bot](https://github.com/apps/iptv-bot) via [update](https://github.com/iptv-org/iptv/actions/runs/${{ github.run_id }}) workflow." -m "${{ steps.playlist-update.outputs.OUTPUT }}" --no-verify
-      - name: commit changes to readme.md
+          npm test
+          python3 -m unittest discover -s tests/python -p 'test_*.py'
+      - name: update approved requests from ott34/iptv
+        if: github.event.repository.has_issues == true
+        run: npm run playlist:update
+      - name: verify streams and generate release
+        run: npm run update
+      - name: commit source changes
         run: |
-          git add README.md
-          git status
-          git commit --allow-empty -m "[Bot] Update README.md" -m "Committed by [iptv-bot](https://github.com/apps/iptv-bot) via [update](https://github.com/iptv-org/iptv/actions/runs/${{ github.run_id }}) workflow." --no-verify
-      - name: push all changes to the repository
-        if: ${{ !env.ACT && github.ref == 'refs/heads/master' }}
-        run: git push
-      - name: deploy public playlists to github pages
-        uses: JamesIves/github-pages-deploy-action@4.1.1
-        if: ${{ !env.ACT && github.ref == 'refs/heads/master' }}
+          git config user.name 'ott34 IPTV automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add streams README.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update ott34 IPTV playlists'
+          fi
+      - name: push source changes to ott34/iptv
+        if: ${{ !env.ACT }}
+        run: git push origin HEAD:master
+      - name: record committed release provenance
+        run: npm run publish:prepare
+      - name: publish playlists and API to ott34 website
+        uses: JamesIves/github-pages-deploy-action@v4
+        if: ${{ !env.ACT }}
         with:
-          repository-name: iptv-org/iptv
-          branch: gh-pages
+          repository-name: ott34/ott34.github.io
+          branch: main
           folder: .gh-pages
-          token: ${{ steps.create-app-token.outputs.token }}
-          git-config-name: iptv-bot[bot]
-          git-config-email: 84861620+iptv-bot[bot]@users.noreply.github.com
-          commit-message: '[Bot] Deploy to GitHub Pages'
+          target-folder: iptv
+          token: ${{ secrets.OTT34_PUBLISH_TOKEN }}
+          git-config-name: ott34 IPTV automation
+          git-config-email: 41898282+github-actions[bot]@users.noreply.github.com
+          commit-message: Publish verified ott34 IPTV playlists and API
           clean: true
-      - name: move .api/streams.json to iptv-org/api
-        uses: JamesIves/github-pages-deploy-action@4.1.1
-        if: ${{ !env.ACT && github.ref == 'refs/heads/master' }}
-        with:
-          repository-name: iptv-org/api
-          branch: gh-pages
-          folder: .api
-          token: ${{ steps.create-app-token.outputs.token }}
-          git-config-name: iptv-bot[bot]
-          git-config-email: 84861620+iptv-bot[bot]@users.noreply.github.com
-          commit-message: '[Bot] Deploy to iptv-org/api'
-          clean: false
+          force: false

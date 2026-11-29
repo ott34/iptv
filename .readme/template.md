@@ -128,6 +128,8 @@ All channel data is taken from the [iptv-org/database](https://github.com/iptv-o
 
 The API documentation can be found in the [iptv-org/api](https://github.com/iptv-org/api) repository.
 
+This fork publishes verified stream data at [ott34.github.io/iptv/api/streams.json](https://ott34.github.io/iptv/api/streams.json). Its [update workflow](https://github.com/ott34/iptv/actions/workflows/update.yml) publishes playlists and API data into `ott34/ott34.github.io` under `iptv/`. See [publishing setup](CONTRIBUTING.md#publishing-setup) for credentials and local commands.
+
 ## Resources
 
 Links to other useful IPTV-related resources can be found in the [iptv-org/awesome-iptv](https://github.com/iptv-org/awesome-iptv) repository.

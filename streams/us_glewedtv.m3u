@@ -15,3 +15,13 @@ https://linear-205.frequency.stream/dist/glewedtv/205/hls/master/playlist.m3u8
 https://linear-253.frequency.stream/dist/glewedtv/253/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TrueHistory.us",True History (720p)
 https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="",Crime & Justice (1080p) [Geo-blocked]
+https://linear-474.frequency.stream/dist/glewedtv/474/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="",Property & Reno (1080p) [Geo-blocked]
+https://linear-476.frequency.stream/dist/glewedtv/476/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="",Real Disaster Channel (1080p) [Geo-blocked]
+https://linear-475.frequency.stream/dist/glewedtv/475/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceLatina.fr",Trace Latina (1080p)
+https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr",Trace Urban (1080p)
+https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8

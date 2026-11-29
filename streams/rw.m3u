@@ -23,3 +23,15 @@ http://197.243.19.131:1935/rtv/rtv/chunklist.m3u8
 http://197.243.19.131:1935/rtv/rtv/chunklist_w2093872577.m3u8
 #EXTINF:-1 tvg-id="RwandaTV.rw",RTV Rwanda (480p) [Not 24/7]
 https://5c46fa289c89f.streamlock.net/rtv/rtv/playlist.m3u8
+#EXTINF:-1 tvg-id="BTNTV.rw",BTN TV
+https://tv.btnrwanda.com:3973/live/btnv2live.m3u8
+#EXTINF:-1 tvg-id="IsiboTV.rw",Isibo TV (720p)
+https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="RwandaTV.rw",RTV Rwanda (480p) [Not 24/7]
+http://197.243.19.131:1935/rtv25/rtv/chunklist.m3u8
+#EXTINF:-1 tvg-id="RwandaTV.rw",RTV Rwanda (480p) [Not 24/7]
+https://5c46fa289c89f.streamlock.net/rtv25/rtv/playlist.m3u8
+#EXTINF:-1 tvg-id="TV1.rw",TV1 (480p)
+https://live.tv1.rw/index.m3u8
+#EXTINF:-1 tvg-id="TV10.rw",TV10 (720p)
+https://5c46fa289c89f.streamlock.net/pub1live/mystream/playlist.m3u8

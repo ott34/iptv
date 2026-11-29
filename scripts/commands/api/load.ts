@@ -1,5 +1,7 @@
-import { Logger } from '@freearhey/core'
+import { Logger, Storage } from '@freearhey/core'
 import { ApiClient } from '../../core'
+import { DATA_DIR } from '../../constants'
+import { enrichChannels } from '../../core/channelMetadata'
 
 async function main() {
   const logger = new Logger()
@@ -10,12 +12,23 @@ async function main() {
     client.download('categories.json'),
     client.download('channels.json'),
     client.download('countries.json'),
+    client.download('feeds.json'),
     client.download('languages.json'),
     client.download('regions.json'),
     client.download('subdivisions.json')
   ]
 
-  await Promise.all(requests)
+  try {
+    await Promise.all(requests)
+  } finally {
+    client.progressBar.stop()
+  }
+  const storage = new Storage(DATA_DIR)
+  const channels = enrichChannels(await storage.json('channels.json'), await storage.json('feeds.json'))
+  await storage.save('channels.json', JSON.stringify(channels))
 }
 
-main()
+main().catch(error => {
+  console.error(error)
+  process.exitCode = 1
+})

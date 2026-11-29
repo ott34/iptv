@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AuroraMediaFilms.gt",Aurora Media Films (720p)
+https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
+#EXTINF:-1 tvg-id="TVFlorencia.gt",TV Florencia (720p)
+https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8

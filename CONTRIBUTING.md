@@ -125,23 +125,27 @@ For scripts to work, you must have [Node.js](https://nodejs.org/en) installed on
 To run scripts use the `npm run <script-name>` command.
 
 - `act:check`: allows to run the [check](https://github.com/ott34/iptv/blob/master/.github/workflows/check.yml) workflow locally. Depends on [nektos/act](https://github.com/nektos/act).
-- `act:format`: allows to test the [format](https://github.com/ott34/iptv/blob/master/.github/workflows/update.yml) workflow locally. Depends on [nektos/act](https://github.com/nektos/act).
+- `act:format`: allows to test the [format](https://github.com/ott34/iptv/blob/master/.github/workflows/format.yml) workflow locally. Depends on [nektos/act](https://github.com/nektos/act).
 - `act:update`: allows to test the [update](https://github.com/ott34/iptv/blob/master/.github/workflows/update.yml) workflow locally. Depends on [nektos/act](https://github.com/nektos/act).
 - `api:load`: downloads the latest channel and stream data from the [iptv-org/api](https://github.com/iptv-org/api).
-- `api:generate`: generates a JSON file with all streams for the [iptv-org/api](https://github.com/iptv-org/api) repository.
-- `api:deploy`: allows to manually upload a JSON file created via `api:generate` to the [iptv-org/api](https://github.com/iptv-org/api) repository. To run the script you must provide your [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) with write access to the repository.
+- `api:generate`: generates `.api/streams.json` from `STREAMS_DIR`.
+- `api:deploy`: publishes `.api/` to `ott34/ott34.github.io`, branch `main`, folder `iptv/api/`, using your Git SSH credentials.
 - `playlist:format`: formats internal playlists. The process includes [URL normalization](https://en.wikipedia.org/wiki/URI_normalization), duplicate removal, removing invalid id's and sorting links by channel name, quality, and label.
 - `playlist:update`: triggers an update of internal playlists. The process involves processing approved requests from issues.
 - `playlist:generate`: generates all public playlists.
 - `playlist:validate`: сhecks ids and links in internal playlists for errors.
 - `playlist:lint`: сhecks internal playlists for syntax errors.
-- `playlist:deploy`: allows to manually publish all generated via `playlist:generate` playlists. To run the script you must provide your [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) with write access to the repository.
+- `playlist:prepare`: prepares candidates from all source playlists, excluding blocklisted entries without modifying the sources.
+- `playlist:probe`: checks candidate streams and writes passing entries to `temp/publish/streams/`. Requires Python 3 and FFmpeg. HLS checks fetch playlists, a media segment, and referenced key/init files; DASH and other protocols must decode a video frame. Checks reflect availability from the runner's region at that time.
+- `publish:generate`: validates verified streams and builds public playlists, API data, and README tables.
+- `publish:prepare`: checks generated URLs against passing probe results and bundles API data, documentation, and `version.json` into `.gh-pages/`.
+- `playlist:deploy`: publishes the verified bundle to `ott34/ott34.github.io`, branch `main`, folder `iptv/`, using your Git SSH credentials. Pass `-- --dry-run` to show the deployment diff without pushing.
 - `readme:update`: updates the list of playlists in [README.md](README.md).
 - `report:create`: shows a list of all current requests and their status.
 - `check`: (shorthand) sequentially runs the `playlist:lint` and `playlist:validate` scripts.
 - `format`: (shorthand) runs the `playlist:format` script.
-- `update`: (shorthand) sequentially runs the `playlist:generate`, `api:generate` and `readme:update` scripts.
-- `deploy`: (shorthand) sequentially runs the `playlist:deploy` and `api:deploy` scripts.
+- `update`: lints sources, prepares and probes candidates, then generates a verified release. Run `api:load` first to refresh metadata.
+- `deploy`: publishes the complete verified release, including `iptv/api/streams.json`, in one commit.
 - `lint`: сhecks the scripts for syntax errors.
 - `test`: runs a test of all the scripts described above.
 
@@ -151,6 +155,20 @@ To automate the run of the scripts described above, we use the [GitHub Actions w
 
 Each workflow includes its own set of scripts that can be run either manually or in response to an event.
 
-- `check`: sequentially runs the `api:load`, `playlist:check` and `playlist:validate` scripts when a new pull request appears, and blocks the merge if it detects an error in it.
-- `format`: sequentially runs `api:load`, `playlist:format`, `playlist:lint` and `playlist:validate` scripts.
-- `update`: every day at 0:00 UTC sequentially runs `api:load`, `playlist:update`, `playlist:lint`, `playlist:validate`, `playlist:generate`, `api:generate` and `readme:update` scripts and deploys the output files if successful.
+- `check`: loads metadata, lints source playlists, and runs TypeScript and Python tests on pull requests or manual runs. Live probes run in the publishing workflow.
+- `format`: manually formats and lints source playlists, then commits changes to `ott34/iptv` on `master`.
+- `update`: runs on source changes pushed to `master`, manually, and daily at 00:00 UTC. It processes approved issues from `ott34/iptv`, verifies streams, generates a release, and publishes it to `ott34/ott34.github.io` on `main` under `iptv/`. Only that folder is replaced. The website's existing GitHub Pages build publishes the resulting commit.
+
+### Publishing setup
+
+In **ott34/iptv → Settings → Secrets and variables → Actions**, add `OTT34_PUBLISH_TOKEN`: a fine-grained personal access token owned by `ott34`, scoped to **ott34/ott34.github.io**, with **Contents: Read and write**. The source workflow uses its own `GITHUB_TOKEN` for changes to `ott34/iptv`; the destination token is used only to publish the website folder. The old `APP_ID` and `APP_PRIVATE_KEY` secrets are no longer used.
+
+Enable Actions in the fork and commit/push the workflow and source changes to `master`. Use **Actions → update → Run workflow** for a manual release. Keep the website's Pages source on `main` at the repository root. Published files include:
+
+- `https://ott34.github.io/iptv/index.m3u`
+- `https://ott34.github.io/iptv/api/streams.json`
+- `https://ott34.github.io/iptv/version.json`
+
+For local publishing, run `npm ci --ignore-scripts`, `npm run api:load`, `npm run update`, and `npm run deploy`. A local deploy uses your SSH access to `git@github.com:ott34/ott34.github.io.git`. Publishing scripts have a fixed destination and do not force-push.
+
+Channel metadata and blocklists are read from the public upstream API. All issue processing and publication writes target `ott34` repositories. Reusable scripts live under `scripts/`; only downloaded data, probe reports, verified build inputs, and generated artifacts belong in ignored `temp/`, `.api/`, and `.gh-pages/` directories.
