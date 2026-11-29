@@ -1,9 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AreWeThereYet.us",Are we there Yet? [Geo-blocked]
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-arewethereyetse-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us",Artflix Movie Classics (720p)
+https://amogonetworx-artflix-1-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BloombergQuicktake.us",Bloomberg Quicktake
 https://bloomberg-quicktake-1-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BloombergTVPlus.us",Bloomberg TV+
+#EXTINF:-1 tvg-id="",Bloomberg TV+
 https://bloomberg-bloombergtv-3-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="EuronewsEnglish.fr",Euronews English (720p) [Not 24/7]
 https://rakuten-euronews-1-se.samsung.wurl.tv/manifest/playlist.m3u8
@@ -13,18 +15,36 @@ https://failarmy-international-se.samsung.wurl.tv/playlist.m3u8
 https://fashiontv-fashiontv-5-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Filmstream.nl",Filmstream
 https://spi-filmstream-1-se.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GBNews.uk",GB News (1080p)
+https://amg01076-lightningintern-gbnewsse-samsungse-q7qjc.amagi.tv/playlist/amg01076-lightningintern-gbnewsse-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="GoUSATV.us",Go Usa TV
 https://brandusa-gousa-1-se.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GrjngoWesternMovies.de",Grjngo Western Movies (720p)
+https://amogonetworx-grjngo-3-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheGuardian.uk",Guardian
 https://rakuten-guardian-1-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="GustoTV.us",Gusto TV
+#EXTINF:-1 tvg-id="",Gusto TV
 https://gustotv-gustotv-2-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MAVTV.us",Mav TV Motorsports Network
+#EXTINF:-1 tvg-id="HomesUnderHammer.us",Homes Under The Hammer (720p)
+https://all3media-homes-under-the-hammer-1-se.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="JustforLaughsGags.us",Just For Laughs Gags (720p)
+https://distributionsjustepourrire-justforlaughsgags-1-se.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LovePets.ca",Love Pets (1080p)
+https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="",Mav TV Motorsports Network
 https://mavtv-mavtvglobal-1-se.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="",Mechplus (720p)
+https://mechtvltd-mechplus-1-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MuseumTVFast.us",Museum TV Fast
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="",Myzen Fit
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-samsungen-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca",NatureTime (1080p)
+https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="Now80s.uk",Now 80s (1080p)
+https://lightning-now80s-samsungse.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NOWRock.uk",Now Rock (720p)
+https://lightning-now90s-samsungse.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PeopleAreAwesome.us",People are Awesome
 https://jukin-peopleareawesome-2-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="",Radical Docs
@@ -43,41 +63,21 @@ https://rakuten-spotlight-9-se.samsung.wurl.tv/playlist.m3u8
 https://rightsboosterltd-scl-1-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Tastemade.us",Tastemade
 https://tmint-aus-samsungswedan.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ThePetCollective.se",The Pet Collective Sweden
+#EXTINF:-1 tvg-id="",The Pet Collective Sweden
 https://the-pet-collective-international-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in",Travelxp
-https://travelxp-travelxp-1-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="",Waterbear
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-samsungse/playlist.m3u8
-#EXTINF:-1 tvg-id="WildEarth.uk",WildEarth [Geo-blocked]
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungse/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us",World Poker Tour
-https://wpt-theworldpokertour-1-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us",Artflix Movie Classics (720p)
-https://amogonetworx-artflix-1-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="GBNews.uk",GB News (1080p)
-https://amg01076-lightningintern-gbnewsse-samsungse-q7qjc.amagi.tv/playlist/amg01076-lightningintern-gbnewsse-samsungse/playlist.m3u8
-#EXTINF:-1 tvg-id="GrjngoWesternMovies.de",Grjngo Western Movies (720p)
-https://amogonetworx-grjngo-3-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="HomesUnderHammer.us",Homes Under The Hammer (720p)
-https://all3media-homes-under-the-hammer-1-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="JustforLaughsGags.us",Just For Laughs Gags (720p)
-https://distributionsjustepourrire-justforlaughsgags-1-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="LovePets.ca",Love Pets (1080p)
-https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8
-#EXTINF:-1 tvg-id="",Mechplus (720p)
-https://mechtvltd-mechplus-1-se.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NatureTime.ca",NatureTime (1080p)
-https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8
-#EXTINF:-1 tvg-id="Now80s.uk",Now 80s (1080p)
-https://lightning-now80s-samsungse.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NOWRock.uk",Now Rock (720p)
-https://lightning-now90s-samsungse.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="",The Wicked Tuna Channel (1080p)
 https://amg00353-lionsgatestudio-wickedtunase-samsungse-w4kcr.amagi.tv/playlist/amg00353-lionsgatestudio-wickedtunase-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceUrban.fr",Trace Urban (1080p)
 https://amg01131-tracetv-traceurbanse-samsungse-ov22d.amagi.tv/playlist/amg01131-tracetv-traceurbanse-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="Trailers.es",Trailers (1080p)
 https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="Travelxp.in",Travelxp
+https://travelxp-travelxp-1-se.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="",Waterbear
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="",WildEarth [Geo-blocked]
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us",World Poker Tour
+https://wpt-theworldpokertour-1-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="XploreTV.us",Xplore (1080p)
 https://amg00111-hearstmediaprod-xploreintlse-samsungse-lvo6s.amagi.tv/playlist/amg00111-hearstmediaprod-xploreintlse-samsungse/playlist.m3u8

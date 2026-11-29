@@ -1,15 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Baywatch.us",Baywatch
 https://d22ljxpuae2sin.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="DegrassiTheNextGeneration.ca",Degrassi The Next Generation (Canada) (720p)
+#EXTINF:-1 tvg-id="",Degrassi The Next Generation (Canada) (720p)
 https://dhx-degrassi-2-ca.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="",DryBar Comedy
 https://drybar-drybarcomedy-1-ca.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us",FailArmy
 https://failarmy-international-ca.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="HauntTV.us",Haunt TV
+#EXTINF:-1 tvg-id="",Haunt TV
 https://blueantmediacanada-haunttv-samsungca.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="HeartlandWebFeed.us",Heartland
+#EXTINF:-1 tvg-id="",Heartland
 https://d76toswjmqqzm.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="InsightTV.nl",Insight TV (720p)
 https://insighttv-samsung-canada.amagi.tv/playlist.m3u8
@@ -17,7 +17,7 @@ https://insighttv-samsung-canada.amagi.tv/playlist.m3u8
 https://inwonder-samsung-canada.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="KidoodleTV.ca",Kidoodle TV
 https://kidoodletv-kdtv-1-ca.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MAVTV.us",Mav TV
+#EXTINF:-1 tvg-id="",Mav TV
 https://mavtv-1-ca.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MHZ.ca",MHZ
 https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8

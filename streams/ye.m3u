@@ -9,9 +9,11 @@ https://svs.itworkscdn.net/almasiralive/almasira.smil/playlist.m3u8
 https://svs.itworkscdn.net/almasiramubacherlive/almasira.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMasirah.ye",Al Masirah TV (720p) [Not 24/7]
 https://svs.itworkscdn.net/almasiralive/almasira/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSahatTV.ye",Al-Sahat TV (720p)
+https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
 #EXTINF:-1 tvg-id="Alghadye.ye",Alghad Almushreq (576p)
 http://82.212.74.3:8000/live/7512.m3u8
-#EXTINF:-1 tvg-id="AlmahriahTV.ye",Almahriah TV (1080p)
+#EXTINF:-1 tvg-id="",Almahriah TV (1080p)
 https://master.starmena-cloud.com/hls/almahriah.m3u8
 #EXTINF:-1 tvg-id="SuhailTV.ye",Suhail TV (576p)
 http://82.212.74.98:8000/live/hls/7726.m3u8
@@ -19,5 +21,3 @@ http://82.212.74.98:8000/live/hls/7726.m3u8
 https://master.starmena-cloud.com/hls/yemenshabab.m3u8
 #EXTINF:-1 tvg-id="YemenTodayTV.ye",Yemen Today TV (480p)
 https://video.yementdy.tv/hls/yementoday.m3u8
-#EXTINF:-1 tvg-id="AlSahatTV.ye",Al-Sahat TV (720p)
-https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8

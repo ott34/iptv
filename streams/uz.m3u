@@ -1,22 +1,20 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Aqlvoy.uz",Aqlvoy (1080p)
+https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BIZCinema.uz",BIZ Cinema (1080p)
 https://st.biztv.uz/hls/c_hi/index.m3u8
+#EXTINF:-1 tvg-id="BIZCinema.uz",BIZ Cinema (1080p)
+https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BIZMusic.uz",BIZ Music (1080p)
 https://st.biztv.uz/hls/m_hi/index.m3u8
 #EXTINF:-1 tvg-id="BIZTV.uz",BIZ TV (1080p)
 https://st.biztv.uz/hls/stream_hi/index.m3u8
-#EXTINF:-1 tvg-id="Milliy.uz",Milliy (480p) [Not 24/7]
-http://milliy.tv/hls/index.m3u8
-#EXTINF:-1 tvg-id="Bolajon.uz",Bolajon (486p)
-https://st1-allplay-uz.b-cdn.net/3/iptv-58/index.m3u8
-#EXTINF:-1 tvg-id="Aqlvoy.uz",Aqlvoy (1080p)
-https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="BIZCinema.uz",BIZ Cinema (1080p)
-https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BIZTV.uz",BIZ TV (1080p)
 https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Bolajon.uz",Bolajon (576p)
 https://stream8.cinerama.uz/1007/playlist.m3u8
+#EXTINF:-1 tvg-id="Bolajon.uz",Bolajon (486p)
+https://st1-allplay-uz.b-cdn.net/3/iptv-58/index.m3u8
 #EXTINF:-1 tvg-id="DasturxonTV.uz",Dasturxon TV (576p)
 https://stream8.cinerama.uz/1206/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="Dunyoboylab.uz",Dunyo bo'ylab (1080p)
@@ -37,6 +35,8 @@ https://stream8.cinerama.uz/1013/tracks-v1a1/playlist.m3u8
 https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Milliy.uz",Milliy (1080p)
 https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="Milliy.uz",Milliy (480p) [Not 24/7]
+http://milliy.tv/hls/index.m3u8
 #EXTINF:-1 tvg-id="MuzTVUzbekistan.uz",Muz TV Uzbekistan (1080p)
 https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="MY5.uz",MY5 (576p)

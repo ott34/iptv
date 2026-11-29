@@ -1,14 +1,24 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="1TV.ge",1TV
+http://nue01-edge01.itdc.ge/gpb/mpegts
 #EXTINF:-1 tvg-id="1TV.ge",1TV (720p)
 https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
 #EXTINF:-1 tvg-id="2TV.ge",2TV (720p)
 https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
 #EXTINF:-1 tvg-id="AbazaTV.ru",Abaza TV
 http://clients.apsny.camera/tv_abaza_tv/index.m3u8
+#EXTINF:-1 tvg-id="ApsuaTV.ge",Apsua TV (1080p)
+https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null
+#EXTINF:-1 tvg-id="BMGTV.ge",BMG TV (1080p)
+https://tv.nucast.tv/lb/ge/bmg/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsGeorgia.ge",Euronews Georgia
+http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts
 #EXTINF:-1 tvg-id="Formula.ge",Formula (1080p)
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 #EXTINF:-1 tvg-id="Formula.ge",Formula (1080p)
 https://tv.cdn.xsg.ge/c4635/TVFormula/playlist.m3u8
+#EXTINF:-1 tvg-id="ImediTV.ge",Imedi TV
+http://nue01-edge01.itdc.ge/imedihd/mpegts
 #EXTINF:-1 tvg-id="ImediTV.ge",Imedi TV (1080p)
 https://tv.cdn.xsg.ge/imedihd/index.m3u8
 #EXTINF:-1 tvg-id="MtavariArkhi.ge",Mtavari Arkhi (480p)
@@ -21,18 +31,6 @@ https://livestream.palitra.ge/hls/palitratv/index.m3u8
 https://live.postv.media/stream/index.m3u8
 #EXTINF:-1 tvg-id="RioniTV.ge",Rioni TV (720p) [Not 24/7]
 http://video.rionitv.com:9090/hls/live/rioni.m3u8
-#EXTINF:-1 tvg-id="TVC.ge",TVC (1080p)
-http://31.146.5.178:8087/play/a009/index.m3u8
-#EXTINF:-1 tvg-id="1TV.ge",1TV
-http://nue01-edge01.itdc.ge/gpb/mpegts
-#EXTINF:-1 tvg-id="ApsuaTV.ge",Apsua TV (1080p)
-https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null
-#EXTINF:-1 tvg-id="BMGTV.ge",BMG TV (1080p)
-https://tv.nucast.tv/lb/ge/bmg/index.m3u8
-#EXTINF:-1 tvg-id="EuronewsGeorgia.ge",Euronews Georgia
-http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts
-#EXTINF:-1 tvg-id="ImediTV.ge",Imedi TV
-http://nue01-edge01.itdc.ge/imedihd/mpegts
 #EXTINF:-1 tvg-id="RioniTV.ge",Rioni TV (720p) [Not 24/7]
 https://video.rionitv.com/hls/live/rioni.m3u8
 #EXTINF:-1 tvg-id="Rustavi2.ge",Rustavi 2
@@ -43,5 +41,7 @@ http://85.117.61.84/setanta3/index.m3u8
 http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="TVPirveli.ge",TV Pirveli
 http://nue01-edge01.itdc.ge/pirvelitv/mpegts
+#EXTINF:-1 tvg-id="TVC.ge",TVC (1080p)
+http://31.146.5.178:8087/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="AbazaTV.ru",АБАЗА-ТВ (1080p)
 https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8

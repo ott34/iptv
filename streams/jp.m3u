@@ -3,15 +3,22 @@
 http://jp.vthanhnetwork.com/AT-X/index.m3u8
 #EXTINF:-1 tvg-id="BS11.jp",BS11 (720p)
 http://jp.vthanhnetwork.com/BS11/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.jp",Cartoon Network HD
+http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="CGNTVJapan.jp",CGNTV Japan (1080p)
 https://cgntvliveweb-944.acs.wecandeo.com/ms/2850/944/index.m3u8
+#EXTINF:-1 tvg-id="CGNTVJapan.jp",CGNTV Japan (1080p)
+#EXTVLCOPT:http-referrer=http://japan.cgntv.net/HD_player_jp.html
+https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
 #EXTINF:-1 tvg-id="CGNTVJapan.jp",CGNTV Japan (720p)
 http://cgntv-glive.ofsdelivery.net/live/cgntv_jp/playlist.m3u8
-#EXTINF:-1 tvg-id="JOCXDTV.jp",Fuji TV (720p)
+#EXTINF:-1 tvg-id="DisneyChannel.jp",Disney Channel
+http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
+#EXTINF:-1 tvg-id="",Fuji TV (720p)
 http://203.162.235.41:15094
-#EXTINF:-1 tvg-id="JOCXDTV.jp",Fuji TV (720p)
+#EXTINF:-1 tvg-id="",Fuji TV (720p)
 http://jp.vthanhnetwork.com/Fuji_TV/index.m3u8
-#EXTINF:-1 tvg-id="JOCXDTV.jp",Fuji TV (540p)
+#EXTINF:-1 tvg-id="",Fuji TV (540p)
 https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTINF:-1 tvg-id="",Gaki no Tsukai (English Subs) (720p)
 https://hamada.gaki-no-tsukai.stream/hls/test.m3u8
@@ -21,26 +28,34 @@ http://203.162.235.41:28107
 http://202.60.106.14:8080/1335/playlist.m3u8
 #EXTINF:-1 tvg-id="GSTV.jp",GSTV (720p)
 https://gstv-tnz-gsmediastreaming.preview-jpea.channel.media.azure.net/dfd06b62-e9d1-4a7f-bcbb-89d2ecbc82ee/preview.ism/manifest(format=mpd-time-csf,audio-only=false)
+#EXTINF:-1 tvg-id="GSTV.jp",GSTV (720p)
+https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
+#EXTINF:-1 tvg-id="",JOJG-DTV (1080p)
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="MTV.jp",MTV
+http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
 #EXTINF:-1 tvg-id="MTV.jp",MTV Japan (720p)
 http://jp.vthanhnetwork.com/MTV/index.m3u8
 #EXTINF:-1 tvg-id="NewJapanProWrestlingWorld.jp",New Japan Pro Wrestling World (540p)
 https://aka-amd-njpwworld-hls-enlive.akamaized.net/hls/video/njpw_en/njpw_en_channel01_3/playlist_DVR.m3u8
 #EXTINF:-1 tvg-id="NHKBS.jp",NHK BS (720p)
 http://203.162.235.41:20099
-#EXTINF:-1 tvg-id="NHKChinese.jp",NHK Chinese Vision (720p)
+#EXTINF:-1 tvg-id="",NHK Chinese Vision (720p)
 https://nhkw-zh-hlscomp.akamaized.net/8thz5iufork8wjip/playlist.m3u8
-#EXTINF:-1 tvg-id="NHKChinese.jp",NHK Chinese Vision (720p)
+#EXTINF:-1 tvg-id="",NHK Chinese Vision (720p)
 https://nhkw-zh-hlscomp.akamaized.net/ixxemlzk1vqvy44o/playlist.m3u8
-#EXTINF:-1 tvg-id="JOAKDTV.jp",NHK G (Tokyo) (720p)
-http://203.162.235.41:14093
-#EXTINF:-1 tvg-id="JOAKDTV.jp",NHK G (Tokyo) (576p)
-http://203.162.235.41:12091
-#EXTINF:-1 tvg-id="JOAKDTV.jp",NHK G (Tokyo) (540p) [Not 24/7]
-https://nhk4.mov3.co/hls/nhk.m3u8
-#EXTINF:-1 tvg-id="JOAKDTV.jp",NHK G (Tokyo) (720p)
-http://jp.vthanhnetwork.com/NHK_G/index.m3u8
-#EXTINF:-1 tvg-id="JOABDTV.jp",NHK E (Tokyo) (720p)
+#EXTINF:-1 tvg-id="",NHK E (Tokyo) (720p)
 http://jp.vthanhnetwork.com/NHK_E/index.m3u8
+#EXTINF:-1 tvg-id="",NHK G (Tokyo) (720p)
+http://203.162.235.41:14093
+#EXTINF:-1 tvg-id="",NHK G (Tokyo) (720p)
+http://jp.vthanhnetwork.com/NHK_G/index.m3u8
+#EXTINF:-1 tvg-id="",NHK G (Tokyo) (576p)
+http://203.162.235.41:12091
+#EXTINF:-1 tvg-id="",NHK G (Tokyo) (540p) [Not 24/7]
+https://nhk4.mov3.co/hls/nhk.m3u8
+#EXTINF:-1 tvg-id="NHKGeneralTV.jp",NHK General TV JOJG-DTV (1080i)
+https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 #EXTINF:-1 tvg-id="NHKKishouSaigai.jp",NHK Kishou Saigai (360p) [Not 24/7]
 https://newssimul-stream.nhk.jp/hls/live/2010561/nhknewssimul/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp",NHK World Japan (1080p)
@@ -57,63 +72,12 @@ https://cdn.nhkworld.jp/www11/nhkworld-tv/bmcc-live/fr/playlist.m3u8
 https://cdn.nhkworld.jp/www11/nhkworld-tv/bmcc-live/pt/playlist.m3u8
 #EXTINF:-1 tvg-id="",NHK World News (Spanish Subs) (720p)
 https://cdn.nhkworld.jp/www11/nhkworld-tv/bmcc-live/es/playlist.m3u8
+#EXTINF:-1 tvg-id="NHKWorldPremium.jp",NHK World Premium (720p)
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldPremium.jp",NHK World Premium (720p) [Not 24/7]
 https://cdn.nhkworld.jp/www11/nhkworld-tv/pre/hlscomp.m3u8
 #EXTINF:-1 tvg-id="NHKWorldPremium.jp",NHK World Premium (480p)
 https://cdn.skygo.mn/live/disk1/NHK_World_Premium/HLSv3-FTA/NHK_World_Premium.m3u8
-#EXTINF:-1 tvg-id="JOAXDTV.jp",Nippon TV (720p)
-http://203.162.235.41:16095
-#EXTINF:-1 tvg-id="JOAXDTV.jp",Nippon TV (720p)
-http://jp.vthanhnetwork.com/Nippon_TV/index.m3u8
-#EXTINF:-1 tvg-id="JOAXDTV.jp",Nippon TV (540p) [Not 24/7]
-https://ntv4.mov3.co/hls/ntv.m3u8
-#EXTINF:-1 tvg-id="NTVNEWS24.jp",NTV News24 (480p)
-https://n24-cdn-live.ntv.co.jp/ch01/index.m3u8
-#EXTINF:-1 tvg-id="NTVNEWS24.jp",NTV News24 (480p)
-https://n24-cdn-live.ntv.co.jp/ch02/index.m3u8
-#EXTINF:-1 tvg-id="ShopChannel.jp",Shop Channel (1080p) [Not 24/7]
-https://stream3.shopch.jp/HLS/master.m3u8
-#EXTINF:-1 tvg-id="JOEXDTV.jp",TV Asahi (720p)
-http://203.162.235.41:18097
-#EXTINF:-1 tvg-id="JORXDTV.jp",TBS (720p)
-http://jp.vthanhnetwork.com/TBS/index.m3u8
-#EXTINF:-1 tvg-id="JORXDTV.jp",TBS (540p)
-https://tbs4.mov3.co/hls/tbs.m3u8
-#EXTINF:-1 tvg-id="JOMXDTV.jp",Tokyo MX1 (720p)
-http://jp.vthanhnetwork.com/Tokyo_MX1/index.m3u8
-#EXTINF:-1 tvg-id="TokyoMX1.jp",Tokyo MX1 (360p)
-https://mcas-eqms-mx2-live.hls.davlive.stream.ne.jp/mt/master/340f27cd590451b1e7d0034b85b5175ddaf05454/EQMS_MX1/master.m3u8
-#EXTINF:-1 tvg-id="TokyoMX2.jp",Tokyo MX2 (720p)
-https://mcas-eqms-mx2-live.hls.davlive.stream.ne.jp/mt/master/340f27cd590451b1e7d0034b85b5175ddaf05454/EQMS_MX2/master.m3u8
-#EXTINF:-1 tvg-id="JORXDTV.jp",TBS (720p)
-http://203.162.235.41:17097
-#EXTINF:-1 tvg-id="JOEXDTV.jp",TV Asahi (720p)
-http://jp.vthanhnetwork.com/TV_Asahi/index.m3u8
-#EXTINF:-1 tvg-id="JOTXDTV.jp",TV Tokyo (720p)
-http://203.162.235.41:19098
-#EXTINF:-1 tvg-id="JOTXDTV.jp",TV Tokyo (720p)
-http://jp.vthanhnetwork.com/TV_Tokyo/index.m3u8
-#EXTINF:-1 tvg-id="Weathernews.jp",Weathernews (720p)
-https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3,audio-only=false).m3u8
-#EXTINF:-1 tvg-id="WOWOWPrime.jp",WOWOW Prime (720p)
-http://203.162.235.41:27106
-#EXTINF:-1 tvg-id="CartoonNetwork.jp",Cartoon Network HD
-http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
-#EXTINF:-1 tvg-id="CGNTVJapan.jp",CGNTV Japan (1080p)
-#EXTVLCOPT:http-referrer=http://japan.cgntv.net/HD_player_jp.html
-https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.jp",Disney Channel
-http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
-#EXTINF:-1 tvg-id="GSTV.jp",GSTV (720p)
-https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
-#EXTINF:-1 tvg-id="",JOJG-DTV (1080p)
-https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="MTV.jp",MTV
-http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
-#EXTINF:-1 tvg-id="NHKGeneralTV.jp",NHK General TV JOJG-DTV (1080i)
-https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldPremium.jp",NHK World Premium (720p)
-https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp",NHK World-Japan (1080p)
 https://cdn.pishow.tv/ott/live/455/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp",NHK World-Japan (1080p)
@@ -122,7 +86,7 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp",NHK World-Japan (720p)
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp",NHK World-Japan (576p)
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",NHK World-Japan (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/417/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp",NHK World-Japan (576p)
@@ -134,19 +98,55 @@ http://170.83.16.50/NHK_WORLD/index.m3u8
 #EXTINF:-1 tvg-id="NipponTV.jp",Nippon TV
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://ntv5.mov3.co/hls/ntv.m3u8
+#EXTINF:-1 tvg-id="",Nippon TV (720p)
+http://203.162.235.41:16095
+#EXTINF:-1 tvg-id="",Nippon TV (720p)
+http://jp.vthanhnetwork.com/Nippon_TV/index.m3u8
+#EXTINF:-1 tvg-id="",Nippon TV (540p) [Not 24/7]
+https://ntv4.mov3.co/hls/ntv.m3u8
+#EXTINF:-1 tvg-id="NTVNEWS24.jp",NTV News24 (480p)
+https://n24-cdn-live.ntv.co.jp/ch01/index.m3u8
+#EXTINF:-1 tvg-id="NTVNEWS24.jp",NTV News24 (480p)
+https://n24-cdn-live.ntv.co.jp/ch02/index.m3u8
 #EXTINF:-1 tvg-id="QVC.jp",QVC (1080p)
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 #EXTINF:-1 tvg-id="SakuranboTV.jp",Sakuranbo TV (1080i)
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
+#EXTINF:-1 tvg-id="ShopChannel.jp",Shop Channel (1080p) [Not 24/7]
+https://stream3.shopch.jp/HLS/master.m3u8
+#EXTINF:-1 tvg-id="",TBS (720p)
+http://203.162.235.41:17097
+#EXTINF:-1 tvg-id="",TBS (720p)
+http://jp.vthanhnetwork.com/TBS/index.m3u8
+#EXTINF:-1 tvg-id="",TBS (540p)
+https://tbs4.mov3.co/hls/tbs.m3u8
+#EXTINF:-1 tvg-id="",Tokyo MX1 (720p)
+http://jp.vthanhnetwork.com/Tokyo_MX1/index.m3u8
+#EXTINF:-1 tvg-id="TokyoMX1.jp",Tokyo MX1 (360p)
+https://mcas-eqms-mx2-live.hls.davlive.stream.ne.jp/mt/master/340f27cd590451b1e7d0034b85b5175ddaf05454/EQMS_MX1/master.m3u8
+#EXTINF:-1 tvg-id="TokyoMX2.jp",Tokyo MX2 (720p)
+https://mcas-eqms-mx2-live.hls.davlive.stream.ne.jp/mt/master/340f27cd590451b1e7d0034b85b5175ddaf05454/EQMS_MX2/master.m3u8
 #EXTINF:-1 tvg-id="TVAsahi.jp",TV Asahi [Not 24/7]
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
+#EXTINF:-1 tvg-id="",TV Asahi (720p)
+http://203.162.235.41:18097
+#EXTINF:-1 tvg-id="",TV Asahi (720p)
+http://jp.vthanhnetwork.com/TV_Asahi/index.m3u8
 #EXTINF:-1 tvg-id="TVTokyo.jp",TV Tokyo
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+#EXTINF:-1 tvg-id="",TV Tokyo (720p)
+http://203.162.235.41:19098
+#EXTINF:-1 tvg-id="",TV Tokyo (720p)
+http://jp.vthanhnetwork.com/TV_Tokyo/index.m3u8
 #EXTINF:-1 tvg-id="TVUYamagata.jp",TV-U Yamagata (1080i)
 https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
 #EXTINF:-1 tvg-id="Weathernews.jp",Weathernews (720p)
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-id="Weathernews.jp",Weathernews (720p)
+https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3,audio-only=false).m3u8
+#EXTINF:-1 tvg-id="WOWOWPrime.jp",WOWOW Prime (720p)
+http://203.162.235.41:27106
 #EXTINF:-1 tvg-id="YTSYamagataTV.jp",YTS Yamagata TV (1080i)
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8

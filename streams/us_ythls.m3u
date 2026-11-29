@@ -19,6 +19,8 @@ https://ythls.armelin.one/channel/UCfymZbh17_3T_UhgjkQ9fRQ.m3u8
 https://ythls.armelin.one/channel/UCwALNfmBX8f2XKt2xe4PMBA.m3u8
 #EXTINF:-1 tvg-id="24Horas.cl",24 Horas (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCTXNz3gjAypWp3EhlIATEJQ.m3u8
+#EXTINF:-1 tvg-id="24KZ.kz",24KZ (720p) [Not 24/7]
+https://ythls.armelin.one/channel/UCnAFKvDuqBGkIfV8Vn0J_CQ.m3u8
 #EXTINF:-1 tvg-id="24News.in",24 News (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCup3etEdjyF1L3sRbU-rKLw.m3u8
 #EXTINF:-1 tvg-id="24NewsHD.pk",24 News HD (1080p) [Not 24/7]
@@ -51,7 +53,7 @@ https://ythls.armelin.one/channel/UCY8r_lukdRi5cK5wjK_O3qw.m3u8
 https://ythls.armelin.one/channel/UCgBAPAcLsh_MAPvJprIz89w.m3u8
 #EXTINF:-1 tvg-id="AbbTakk.pk",Abb Takk (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UC5mwDEzm4FzXKoHPBDnuUQQ.m3u8
-#EXTINF:-1 tvg-id="ABCNewsSydney.au",ABC News Australia (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",ABC News Australia (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCVgO39Bk5sMo66-6o6Spn6Q.m3u8
 #EXTINF:-1 tvg-id="",ABC TV News (YouTube) (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCPW-5qfYGNR8XYrvESrqJKA.m3u8
@@ -77,9 +79,9 @@ https://ythls.armelin.one/channel/UCtzTaKI8AkiSjyzm1_JbMUg.m3u8
 https://ythls.armelin.one/channel/UCNApqoVYJbYSrni4YsbXzyQ.m3u8
 #EXTINF:-1 tvg-id="AdomTV.gh",Adom TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCKlgbbF9wphTKATOWiG5jPQ.m3u8
-#EXTINF:-1 tvg-id="AfricanewsEnglish.cg",Africanews English (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Africanews English (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UC1_E8NeF5QHY2dtdLRBCCLA.m3u8
-#EXTINF:-1 tvg-id="AfricanewsFrench.cg",Africanews Français (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Africanews Français (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UC25EuGAePOPvPrUA5cmu3dQ.m3u8
 #EXTINF:-1 tvg-id="AfriqueMedia.cm",Afrique Média (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCOBMhI7TtRLTAGpcTjNvYCw.m3u8
@@ -93,13 +95,13 @@ https://ythls.armelin.one/channel/UCahpxixMCwoANAftn6IxkTg.m3u8
 https://ythls.armelin.one/channel/UCV01ajGl6nt09h40iDoHDNg.m3u8
 #EXTINF:-1 tvg-id="AlGhadTV.eg",Al Ghad (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCH4UNKBHSNwstan99YDoCVg.m3u8
-#EXTINF:-1 tvg-id="AlHadath.ae",Al Hadath TV (1080p)
+#EXTINF:-1 tvg-id="",Al Hadath TV (1080p)
 https://ythls.armelin.one/channel/UCrj5BGAhtWxDfqbza9T9hqA.m3u8
 #EXTINF:-1 tvg-id="AlHudaTV.ke",Al Huda TV (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCdTAsRrQEp-IVoMzKoRG4ZQ.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa",Al Jazeera Arabic (1080p)
 https://ythls.armelin.one/channel/UCfiwzLy-8yKzIbsmZTzxDgw.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa",Al Jazeera English (1080p)
+#EXTINF:-1 tvg-id="",Al Jazeera English (1080p)
 https://ythls.armelin.one/channel/UCNye-wNBqNL5ZzHSJj3l8Bg.m3u8
 #EXTINF:-1 tvg-id="AlKaheraWalNas.eg",Al Kahera Wal Nas (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCzWdc0aUo0IDk5ysLrt04hw.m3u8
@@ -143,9 +145,9 @@ https://ythls.armelin.one/channel/UCE2606prvXQc_noEqKxVJXA.m3u8
 https://ythls.armelin.one/channel/UCFRj7FPKTthzA_gfE2PsGJQ.m3u8
 #EXTINF:-1 tvg-id="JapaNews24.jp",ANN JapaNews24 (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCGCZAYq5Xxojl_tSXcVJhiQ.m3u8
-#EXTINF:-1 tvg-id="JOAIDTV.jp",Aomori TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Aomori TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCdNYphHZdRYjpys_gwofUNQ.m3u8
-#EXTINF:-1 tvg-id="AP1TV.np",AP1 TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",AP1 TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCFlPB2adH_uHaJfUCODTdrQ.m3u8
 #EXTINF:-1 tvg-id="AradanaTV.in",Aradana TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCMnz0yLX3afzFc8y822YO5g.m3u8
@@ -177,7 +179,7 @@ https://ythls.armelin.one/channel/UCMDzPE_7fcZSRJgpwIVor_A.m3u8
 https://ythls.armelin.one/channel/UCQ8kxAu_on_YzVPMjB03rqA.m3u8
 #EXTINF:-1 tvg-id="AwazTVNetwork.pk",Awaz TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCd0sEeyvD_K9YYw0yPTKDhw.m3u8
-#EXTINF:-1 tvg-id="Ayaat.sa",Ayaat (720p)
+#EXTINF:-1 tvg-id="",Ayaat (720p)
 https://ythls.armelin.one/channel/UC89SSMnCKzXdZsIs_GB6QBg.m3u8
 #EXTINF:-1 tvg-id="AZMTV.ar",AZM TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCf0t3JPPILv3Pt4GiWwU3Ew.m3u8
@@ -213,7 +215,7 @@ https://ythls.armelin.one/channel/UCApLxl6oYQafxvykuoC2uxQ.m3u8
 https://ythls.armelin.one/channel/UCedt33latJW7StRfdF4-1FQ.m3u8
 #EXTINF:-1 tvg-id="BolNews.pk",Bol News (1080p)
 https://ythls.armelin.one/channel/UCz2yxQJZgiB_5elTzqV7FiQ.m3u8
-#EXTINF:-1 tvg-id="BTBHD.pl",Bombaska Telewizja Boża (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Bombaska Telewizja Boża (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCNmXUDT4hoiHhtzPvCfJOeQ.m3u8
 #EXTINF:-1 tvg-id="BSNYouTube.jp",BSN (Youtube) (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCoAQNKxgfE32ai4mOXNXvug.m3u8
@@ -227,9 +229,9 @@ https://ythls.armelin.one/channel/UC9Ac9DjBEmNqjAYxf8V1HPA.m3u8
 https://ythls.armelin.one/channel/UCUolbhtv_MvkJlxsqDk0abw.m3u8
 #EXTINF:-1 tvg-id="CAFTV.eg",CAF TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCr5K057x3mHroPHsNk9OiwA.m3u8
-#EXTINF:-1 tvg-id="ChamberofRepresentatives.uy",Cámara de Representantes (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Cámara de Representantes (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCUxioxgZ7obrP3wVJApAK1w.m3u8
-#EXTINF:-1 tvg-id="ChamberofRepresentatives.co",Cámara de Representantes (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Cámara de Representantes (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCzescUFTh2jiZkYIx9uZtqA.m3u8
 #EXTINF:-1 tvg-id="CamaradeSenadores.uy",Cámara de Senadores (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCyM7oro5NhR5oPyMEFB_rUA.m3u8
@@ -289,7 +291,7 @@ https://ythls.armelin.one/channel/UCILYNzZvWNUPaALmDJBIMAw.m3u8
 https://ythls.armelin.one/channel/UCEXGDNclvmg6RW0vipJYsTQ.m3u8
 #EXTINF:-1 tvg-id="ChukyoTVNews.jp",Chukyo TV News (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCxiRdfyH0FtFCRZTRfRsdsA.m3u8
-#EXTINF:-1 tvg-id="CHVNoticias.cl",CHV Noticias (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",CHV Noticias (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCRsUoZYC1ULUspipMRnMhwg.m3u8
 #EXTINF:-1 tvg-id="CitizenTV.ke",Citizen TV (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UChBQgieUidXV1CmDxSdRm3g.m3u8
@@ -395,9 +397,9 @@ https://ythls.armelin.one/channel/UCEXUo0sBf0_w8rnckXuBcFA.m3u8
 https://ythls.armelin.one/channel/UC-6dz560kcpeLmxceZzn44A.m3u8
 #EXTINF:-1 tvg-id="DunyaNews.pk",Dunya News (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCnMBV5Iw4WqKILKue1nP6Hg.m3u8
-#EXTINF:-1 tvg-id="DWArabic.de",DW Arabic (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",DW Arabic (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UC30ditU5JI16o5NbFsHde_Q.m3u8
-#EXTINF:-1 tvg-id="DWEnglish.de",DW English (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",DW English (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCknLrEdhRCp1aegoMqRaCZg.m3u8
 #EXTINF:-1 tvg-id="DZRHNewsTV.ph",DZRH News TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCcTiBX8js_djhSSlmJRI99A.m3u8
@@ -477,13 +479,13 @@ https://ythls.armelin.one/channel/UCptENFbwjv79hmQPymnwKcA.m3u8
 https://ythls.armelin.one/channel/UC_cZYFovNQTsKw1ZLmO_AMA.m3u8
 #EXTINF:-1 tvg-id="FMNews.in",FM News (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCwGojq7oNNrMNaAMtyBhK0Q.m3u8
-#EXTINF:-1 tvg-id="France24Arabic.fr",France 24 Arabic (1080p)
+#EXTINF:-1 tvg-id="",France 24 Arabic (1080p)
 https://ythls.armelin.one/channel/UCdTyuXgmJkG_O8_75eqej-w.m3u8
-#EXTINF:-1 tvg-id="France24English.fr",France 24 English (1080p)
+#EXTINF:-1 tvg-id="",France 24 English (1080p)
 https://ythls.armelin.one/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg.m3u8
-#EXTINF:-1 tvg-id="France24Espanol.fr",France 24 Español (1080p)
+#EXTINF:-1 tvg-id="",France 24 Español (1080p)
 https://ythls.armelin.one/channel/UCUdOoVWuWmgo1wByzcsyKDQ.m3u8
-#EXTINF:-1 tvg-id="France24French.fr",France 24 French (1080p)
+#EXTINF:-1 tvg-id="",France 24 French (1080p)
 https://ythls.armelin.one/channel/UCCCPCZNChQdGa9EkATeye4g.m3u8
 #EXTINF:-1 tvg-id="FranceInter.fr",France Inter (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCJldRgT_D7Am-ErRHQZ90uw.m3u8
@@ -503,7 +505,7 @@ https://ythls.armelin.one/channel/UCqGxkgVnPc7arUR7MdCi99g.m3u8
 https://ythls.armelin.one/channel/UCoRq_Eg3xg4Ed0NJKhRYiQA.m3u8
 #EXTINF:-1 tvg-id="",GEGAR (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCd4d3fL-QZPCd9vMiUFhXLQ.m3u8
-#EXTINF:-1 tvg-id="M4.at",GemeindeTV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",GemeindeTV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCbGaZEFvBLMe8eNgoBFDRZg.m3u8
 #EXTINF:-1 tvg-id="GipsyTvWien.at",GipsyTv Wien (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCDQ8ziK0-ANT-F906M71dJg.m3u8
@@ -517,7 +519,7 @@ https://ythls.armelin.one/channel/UC35KuZBNIj4S5Ls0yjY-UHQ.m3u8
 https://ythls.armelin.one/channel/UCQC1wGbOOIoC23fRGxt4kbg.m3u8
 #EXTINF:-1 tvg-id="GoodnessTV.in",Goodness TV (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCvSkU6Ut85o2B34fD5F1Fyw.m3u8
-#EXTINF:-1 tvg-id="GovernmentofSaintLucia.lc",Government of Saint Lucia (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Government of Saint Lucia (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UC4al3A_gysYEIzAM1L2qZbg.m3u8
 #EXTINF:-1 tvg-id="GrandGeneveTV.fr",Grand Genève TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCXFfYlxx1CDljLyXwXFbL1A.m3u8
@@ -643,7 +645,7 @@ https://ythls.armelin.one/channel/UCuo69XR8nCP4Ss8ko_5Xbuw.m3u8
 https://ythls.armelin.one/channel/UCuY5alRypQX4gD1xlFBVzJQ.m3u8
 #EXTINF:-1 tvg-id="",Kfm 94.5 (720p)
 https://ythls.armelin.one/channel/UCVklphu0DdSFQaoRu1e0fsw.m3u8
-#EXTINF:-1 tvg-id="KGTFDT1.us",KGTF-DT1 (PBS Guam)
+#EXTINF:-1 tvg-id="",KGTF-DT1 (PBS Guam)
 https://ythls.armelin.one/channel/UCaVp5oNNuIZVU7qqhSX0LGQ.m3u8
 #EXTINF:-1 tvg-id="KNR1.gl",KNR1 (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCIjOAtv53RHerlfl98fZmcQ.m3u8
@@ -703,7 +705,7 @@ https://ythls.armelin.one/channel/UCDKjhgRoPF1CQk7HluMz23A.m3u8
 https://ythls.armelin.one/channel/UCrJDHlh0u9KdOB7A559n7uA.m3u8
 #EXTINF:-1 tvg-id="Malaga24h.es",Málaga 24h (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCoMWImnPAur6JhXDK63dpAg.m3u8
-#EXTINF:-1 tvg-id="Malaimurasu.in",Malaimurasu (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Malaimurasu (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCXbufH95DIUqyAWSzeDI0JQ.m3u8
 #EXTINF:-1 tvg-id="ManoramaNews.in",Manorama News
 https://ythls.armelin.one/channel/UCP0uG-mcMImgKnJz-VjJZmQ.m3u8
@@ -733,7 +735,7 @@ https://ythls.armelin.one/channel/UCem4zrffr93cp-o8cOPDhdQ.m3u8
 https://ythls.armelin.one/channel/UC_KlNwS1QQ9QMPRg9dGNHNw.m3u8
 #EXTINF:-1 tvg-id="MegaTV.in",Mega TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCsJgeHqYFzBzQRa5ZmhJo7w.m3u8
-#EXTINF:-1 tvg-id="Meganoticias.cl",Meganoticias (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Meganoticias (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCkccyEbqhhM3uKOI6Shm-4Q.m3u8
 #EXTINF:-1 tvg-id="MESat.eg",MESat (480p) [Not 24/7]
 https://ythls.armelin.one/channel/UCg5uHOxrP5GkMWldOavPKGQ.m3u8
@@ -771,7 +773,7 @@ https://ythls.armelin.one/channel/UCKpFgDhnwRvUauqsd5h98fw.m3u8
 https://ythls.armelin.one/channel/UC5IF8NlxMW1GkEUUqWJJBIw.m3u8
 #EXTINF:-1 tvg-id="NET.id",NET. [Not 24/7]
 https://ythls.armelin.one/channel/UC1-ATnDVEwKT6-0aEeJ2ibA.m3u8
-#EXTINF:-1 tvg-id="NethraTV.in",Nethra TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Nethra TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UC6b6XrsNOxQiS-FdfE8-Avw.m3u8
 #EXTINF:-1 tvg-id="NevoMusic.uz",NevoMusic (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCkaUg9b9LplVoJdx1JwwyOg.m3u8
@@ -835,7 +837,7 @@ https://ythls.armelin.one/channel/UCSPEjw8F2nQDtmUKPFNF7_A.m3u8
 https://ythls.armelin.one/channel/UC8iN-WKPu820ve-4t9NxHRw.m3u8
 #EXTINF:-1 tvg-id="NireekshanaTV.in",Nireekshana TV (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCE2odzsjyDOClc7lCIdZ6OQ.m3u8
-#EXTINF:-1 tvg-id="NoticiasCaracolAhora.co",Noticias Caracol Ahora (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Noticias Caracol Ahora (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UC2Xq2PK-got3Rtz9ZJ32hLQ.m3u8
 #EXTINF:-1 tvg-id="Nova24TV.si",Nova24TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCjYCgkpX1eQCTne99oT63yA.m3u8
@@ -983,11 +985,11 @@ https://ythls.armelin.one/channel/UCgrmHAblzN-QzMMgl2oNRog.m3u8
 https://ythls.armelin.one/channel/UCHlCp7kL8jC9HJrSVJuNJzA.m3u8
 #EXTINF:-1 tvg-id="RozeNews.pk",Roze News (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCfULVYTlFOpgb5B_bchTz3Q.m3u8
-#EXTINF:-1 tvg-id="TeleDjibouti4.dj",RTD
+#EXTINF:-1 tvg-id="",RTD
 https://ythls.armelin.one/channel/UCB0NxICFmGabAalD46J2i4A.m3u8
 #EXTINF:-1 tvg-id="RTNC.cd",RTNC (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCip2DNtZUPC82a_xLLTFcgA.m3u8
-#EXTINF:-1 tvg-id="TVCaraibes.ht",RTV Caraibes (480p) [Not 24/7]
+#EXTINF:-1 tvg-id="",RTV Caraibes (480p) [Not 24/7]
 https://ythls.armelin.one/channel/UCWwP6VfG61i7BWSV0H3Jn9A.m3u8
 #EXTINF:-1 tvg-id="RTVDukagjini.xk",RTV Dukagjini (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCL3nrPOUK0MCcm5nFk800xQ.m3u8
@@ -1011,7 +1013,7 @@ https://ythls.armelin.one/channel/UCQ_FATLW83q-4xJ2fsi8qAw.m3u8
 https://ythls.armelin.one/channel/UCJekW1Vj5fCVEGdye_mBN6Q.m3u8
 #EXTINF:-1 tvg-id="SandeshNews.in",Sandesh News (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCiAH2s_M6nPfGZk-PpfyPkg.m3u8
-#EXTINF:-1 tvg-id="SansadTV.in",Sansad TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Sansad TV (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCISgnSNwqQ2i8lhCun3KtQg.m3u8
 #EXTINF:-1 tvg-id="SasaTV.ke",Sasa TV (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCrBGAWr24pPQn-HUWZDBelQ.m3u8
@@ -1087,7 +1089,7 @@ https://ythls.armelin.one/channel/UCjElJyiXmQXnWmceQ1JyKrA.m3u8
 https://ythls.armelin.one/channel/UCEQZDk3FFLNM67Hx4jQaXVw.m3u8
 #EXTINF:-1 tvg-id="SzarvasiTelevizio.hu",Szarvasi Televízió (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCI25fQ-PhqM2vsdQRLcR8bw.m3u8
-#EXTINF:-1 tvg-id="T13.cl",T13 (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",T13 (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCsRnhjcUCR78Q3Ud6OXCTNg.m3u8
 #EXTINF:-1 tvg-id="TaiwanPlusTV.tw",Taiwan Plus (1080p)
 https://ythls.armelin.one/channel/UC7c6rvyAZLpKGk8ttVnpnLA.m3u8
@@ -1097,7 +1099,7 @@ https://ythls.armelin.one/channel/UCRaoHR6b3zViY9QxfgFNntQ.m3u8
 https://ythls.armelin.one/channel/UCEz71zXmApKBYiH1fReemeA.m3u8
 #EXTINF:-1 tvg-id="TBSeFM.kr",TBS eFM (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCHjDAeTbO4fQilomLD-kaXg.m3u8
-#EXTINF:-1 tvg-id="TBSNEWS.jp",TBS News (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",TBS News (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UC6AG81pAkf6Lbi_1VC5NmPA.m3u8
 #EXTINF:-1 tvg-id="TSN.ua",TCH (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCXoJ8kY9zpLBEz-8saaT3ew.m3u8
@@ -1115,7 +1117,7 @@ https://ythls.armelin.one/channel/UCPr0HEFKN8wtDIfcPsVB10Q.m3u8
 https://ythls.armelin.one/channel/UCy-r-BQ5BQRU6rzGS73-WBQ.m3u8
 #EXTINF:-1 tvg-id="TelefeSantaFe.ar",Telefe Santa Fe (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCOkh97CpojxaoUris4jkiRQ.m3u8
-#EXTINF:-1 tvg-id="TeleRadyo.ph",TeleRadyo (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",TeleRadyo (720p) [Not 24/7]
 https://ythls.armelin.one/channel/UCs_VNu-FQ0WcJnD4QkmIL5w.m3u8
 #EXTINF:-1 tvg-id="Telesol.ar",Telesol (TLS) (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCG7dtDLsyjkyrfoo5oGtcXw.m3u8
@@ -1301,7 +1303,7 @@ https://ythls.armelin.one/channel/UCFIlFvYMWkPE6uDcjdro1UA.m3u8
 https://ythls.armelin.one/channel/UCX0QrFrUrE3Vu7wUcvwQKSw.m3u8
 #EXTINF:-1 tvg-id="TVSlowianin.pl",TV Słowianin (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCpUZqLZNnVwlBIeOZYslMDw.m3u8
-#EXTINF:-1 tvg-id="JOWIDTV.jp",TV-U Yamagata (Youtube) (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",TV-U Yamagata (Youtube) (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCTWatTAOnFVB0vwIetZCTHw.m3u8
 #EXTINF:-1 tvg-id="TVBSNews.tw",TVBS News (TVBS新聞台)
 https://ythls.armelin.one/channel/UC5nwNW4KdC0SzrhF9BXEYOQ.m3u8
@@ -1347,7 +1349,7 @@ https://ythls.armelin.one/channel/UCvCTWHCbBC0b9UIeLeNs8ug.m3u8
 https://ythls.armelin.one/channel/UCVFiIRuxJ2GmJLUkHmlmj4w.m3u8
 #EXTINF:-1 tvg-id="ElWatania1.tn",Watania 1 (1080p)
 https://ythls.armelin.one/channel/UCdvWVsmQBROkgcGzVep73oA.m3u8
-#EXTINF:-1 tvg-id="Watania2.tn",Watania 2 (480p)
+#EXTINF:-1 tvg-id="",Watania 2 (480p)
 https://ythls.armelin.one/channel/UCJW9gatYczI191TunQxMGbA.m3u8
 #EXTINF:-1 tvg-id="",WB Kids Français
 https://ythls.armelin.one/channel/UCqvIdlrnd4DCcqp2DZwaZYw.m3u8
@@ -1417,9 +1419,7 @@ https://ythls.armelin.one/channel/UCEduOt4TK8TtOaznB45TrhA.m3u8
 https://ythls.armelin.one/channel/UC5V8mErVFOpcQXEb3y9IMZw.m3u8
 #EXTINF:-1 tvg-id="",Телеканал Прямий (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCH9H_b9oJtSHBovh94yB5HA.m3u8
-#EXTINF:-1 tvg-id="UNIANTV.ua",УНІАН (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",УНІАН (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCKCVeAihEfJr-pGH7B73Wyg.m3u8
-#EXTINF:-1 tvg-id="24KZ.kz",24KZ (720p) [Not 24/7]
-https://ythls.armelin.one/channel/UCnAFKvDuqBGkIfV8Vn0J_CQ.m3u8
 #EXTINF:-1 tvg-id="CENTR.ua",Центр (1080p) [Not 24/7]
 https://ythls.armelin.one/channel/UCQeGq915GhiFlOE-fuoXGKQ.m3u8

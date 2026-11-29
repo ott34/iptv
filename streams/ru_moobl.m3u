@@ -49,7 +49,7 @@ http://moobl.ru/hls/Live_tv.m3u8
 http://moobl.ru/hls/MCM_Top.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.ru",Nat Geo Wild
 http://moobl.ru/hls/Nat_geo_wild.m3u8
-#EXTINF:-1 tvg-id="NickelodeonCIS.ru",Nickelodeon
+#EXTINF:-1 tvg-id="",Nickelodeon
 http://moobl.ru/hls/Nickelodeon.m3u8
 #EXTINF:-1 tvg-id="OceanTV.ru",Ocean TV
 http://moobl.ru/hls/Ocean_tv.m3u8
@@ -77,7 +77,7 @@ http://moobl.ru/hls/Belarus3_hd.m3u8
 http://moobl.ru/hls/Belarus4_Brest.m3u8
 #EXTINF:-1 tvg-id="",Беларусь 4 Витебск HD
 http://moobl.ru/hls/Belarus4_Vitebsk.m3u8
-#EXTINF:-1 tvg-id="Belarus5Internet.by",Беларусь 5 Интернет
+#EXTINF:-1 tvg-id="",Беларусь 5 Интернет
 http://moobl.ru/hls/Belarus5_hd.m3u8
 #EXTINF:-1 tvg-id="",Беларусь 24 HD
 http://moobl.ru/hls/Belarus24_hd.m3u8
@@ -125,7 +125,7 @@ http://moobl.ru/hls/Evrokino.m3u8
 http://moobl.ru/hls/Zhar_ptica.m3u8
 #EXTINF:-1 tvg-id="ZhivayaPlaneta.ru",Живая Планета
 http://moobl.ru/hls/Zhivaya_Planeta.m3u8
-#EXTINF:-1 tvg-id="ZhiviHD.ru",ЖИВИ HD
+#EXTINF:-1 tvg-id="",ЖИВИ HD
 http://moobl.ru/hls/Jivi_hd.m3u8
 #EXTINF:-1 tvg-id="Zhivi.ru",ЖИВИ!
 http://moobl.ru/hls/Jivi.m3u8
@@ -163,11 +163,11 @@ http://moobl.ru/hls/KVN.m3u8
 http://moobl.ru/hls/Kineko.m3u8
 #EXTINF:-1 tvg-id="KinoTV.ru",Кино ТВ
 http://moobl.ru/hls/Kino_tv.m3u8
-#EXTINF:-1 tvg-id="KinomixHD.ru",Киномикс HD
+#EXTINF:-1 tvg-id="",Киномикс HD
 http://moobl.ru/hls/Kinomix_HD.m3u8
 #EXTINF:-1 tvg-id="Kinopokaz.ru",Кинопоказ
 http://moobl.ru/hls/Kinopokaz.m3u8
-#EXTINF:-1 tvg-id="KinopremyeraHD.ru",Кинопремьера HD
+#EXTINF:-1 tvg-id="",Кинопремьера HD
 http://moobl.ru/hls/Kinopremyera_hd.m3u8
 #EXTINF:-1 tvg-id="",Кнопка ТВ
 http://moobl.ru/hls/Knopka_tv.m3u8
@@ -187,7 +187,7 @@ http://moobl.ru/hls/Liaminortv.m3u8
 http://moobl.ru/hls/SuperGeroi.m3u8
 #EXTINF:-1 tvg-id="Mir.ru",МИР
 http://moobl.ru/hls/MIR.m3u8
-#EXTINF:-1 tvg-id="Mir24HD.ru",МИР 24 HD
+#EXTINF:-1 tvg-id="",МИР 24 HD
 http://moobl.ru/hls/MIR_24_hd.m3u8
 #EXTINF:-1 tvg-id="",МИР (+2)
 http://moobl.ru/hls/MIR_plus2.m3u8
@@ -209,13 +209,13 @@ http://moobl.ru/hls/Muzsoyuz.m3u8
 http://moobl.ru/hls/Muzyka_pervogo.m3u8
 #EXTINF:-1 tvg-id="Mult.ru",Мульт
 http://moobl.ru/hls/Mult.m3u8
-#EXTINF:-1 tvg-id="MultHD.ru",Мульт HD
+#EXTINF:-1 tvg-id="",Мульт HD
 http://moobl.ru/hls/Mult_hd.m3u8
 #EXTINF:-1 tvg-id="Multimania.ru",Мультимания
 http://moobl.ru/hls/Multimania.m3u8
 #EXTINF:-1 tvg-id="Multimuzyka.ru",Мультимузыка
 http://moobl.ru/hls/Multimuzyka.m3u8
-#EXTINF:-1 tvg-id="NanoHD.ru",Нано ТВ HD
+#EXTINF:-1 tvg-id="",Нано ТВ HD
 http://moobl.ru/hls/Nano_tv_hd.m3u8
 #EXTINF:-1 tvg-id="",Наука 2.0 HD
 http://moobl.ru/hls/Nauka_20_hd.m3u8
@@ -233,7 +233,7 @@ http://moobl.ru/hls/NTV_plus2.m3u8
 http://moobl.ru/hls/NTV_plus4.m3u8
 #EXTINF:-1 tvg-id="",НТВ +7
 http://moobl.ru/hls/NTV_plus7.m3u8
-#EXTINF:-1 tvg-id="NTVHD.ru",НТВ HD
+#EXTINF:-1 tvg-id="",НТВ HD
 http://moobl.ru/hls/NTV_hd.m3u8
 #EXTINF:-1 tvg-id="NTVMir.ru",НТВ Мир
 http://moobl.ru/hls/NTV_mir.m3u8
@@ -299,7 +299,7 @@ http://moobl.ru/hls/Rodnoy_kanal.m3u8
 http://moobl.ru/hls/Russia_1.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru",Россия 24
 http://moobl.ru/hls/Russia_24.m3u8
-#EXTINF:-1 tvg-id="Russia1HD.ru",Россия HD
+#EXTINF:-1 tvg-id="",Россия HD
 http://moobl.ru/hls/Russia_1_hd.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru",Россия-Культура
 http://moobl.ru/hls/Russia_K.m3u8

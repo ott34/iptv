@@ -8,6 +8,12 @@ http://connectiktv.ddns.me:8080/live/61f1b992a6e8a-1/index.m3u8
 https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/master.m3u8
 #EXTINF:-1 tvg-id="Afrobit.cm",Afrobit (480p) [Not 24/7]
 http://connectiktv.ddns.me:8080/live/61f2632aa8934-1/index.m3u8
+#EXTINF:-1 tvg-id="AlloCine.cm",Allo Cine (1080p)
+https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
+#EXTINF:-1 tvg-id="BalafonTV.cm",Balafon TV [Geo-blocked]
+https://broadcasting-channels.com:9044/hls/test.m3u8
+#EXTINF:-1 tvg-id="CAM10TV.cm",CAM 10 TV (720p)
+https://stream.it-innov.com/cam10tv/index.m3u8
 #EXTINF:-1 tvg-id="Canal2International.cm",Canal 2 International (360p) [Not 24/7]
 https://tgn.bozztv.com/ssh101/ssh101/canal2live/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaldeVie.cm",Canal de Vie (360p)
@@ -20,12 +26,19 @@ http://connectiktv.ddns.me:8080/live/63b4aa65658ce/index.m3u8
 http://connectiktv.ddns.me:8080/live/620e3a0d3d67c/index.m3u8
 #EXTINF:-1 tvg-id="CRTV.cm",CRTV (480p) [Not 24/7]
 https://edge.vedge.infomaniak.com/livecast/ik:fluxvideo-crtv/manifest.m3u8
+#EXTINF:-1 tvg-id="CRTVNews.cm",CRTV News (1080p)
+https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8
+#EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm",CRTV Sports and Entertainment (360p)
+#EXTVLCOPT:http-referrer=https://crtv.cm/live/crtv-sport
+https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
 #EXTINF:-1 tvg-id="CTVAfrique.cm",CTV Afrique (720p)
 https://stream.it-innov.com/ctv/index.m3u8
 #EXTINF:-1 tvg-id="DikaloTV.cm",Dikalo TV (480p) [Not 24/7]
 http://connectiktv.ddns.me:8080/live/624ae47756693/index.m3u8
 #EXTINF:-1 tvg-id="ExcelDiscoveryTV.cm",Excel Discovery TV (480p) [Not 24/7]
 http://connectiktv.ddns.me:8080/live/61f6352d2b4d5-1/index.m3u8
+#EXTINF:-1 tvg-id="ForYouTV.cm",For You TV
+https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8
 #EXTINF:-1 tvg-id="GloryChristChannel.cm",Glory Christ Channel (720p)
 https://stream.it-innov.com/gcc/index.m3u8
 #EXTINF:-1 tvg-id="Horizon3TV.cm",Horizon3 TV (480p) [Not 24/7]
@@ -34,6 +47,8 @@ http://connectiktv.ddns.me:8080/live/63bae88242fa7/index.m3u8
 http://connectiktv.ddns.me:8080/live/61fe0d83e5efe/index.m3u8
 #EXTINF:-1 tvg-id="IBAChannel.cm",IBA Channel (720p) [Not 24/7]
 https://video1.getstreamhosting.com:1936/8190/8190/playlist.m3u8
+#EXTINF:-1 tvg-id="LauraDaveMediaTV.cm",Laura Dave Media TV (720p)
+https://streaming.lauradavemedia.com/ldm/index.m3u8
 #EXTINF:-1 tvg-id="LeaderGospel.cm",Leader Gospel (480p) [Not 24/7]
 http://connectiktv.ddns.me:8080/live/61f633c3bae59-1/index.m3u8
 #EXTINF:-1 tvg-id="LeaderPhoenix.cm",Leader Phoenix (480p) [Not 24/7]
@@ -46,6 +61,8 @@ https://stream.it-innov.com/misec/index.m3u8
 http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="PlayTV.cm",Play TV (720p) [Not 24/7]
 http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
+#EXTINF:-1 tvg-id="PLEXTV.cm",PLEX TV (720p)
+http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8
 #EXTINF:-1 tvg-id="PLEXTV.cm",PLEX TV (360p) [Not 24/7]
 http://connectiktv.ddns.me:8080/live/61f1a681f3a0e-1/index.m3u8
 #EXTINF:-1 tvg-id="RepentanceTV.cm",Repentance TV (480p) [Not 24/7]
@@ -62,20 +79,3 @@ http://connectiktv.ddns.me:8080/live/62455ef0ac47a/index.m3u8
 https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/vision4/hls_video/index.m3u8
 #EXTINF:-1 tvg-id="VSRTV.cm",VS RTV (480p) [Not 24/7]
 http://connectiktv.ddns.me:8080/live/61f65016ea2be-1/index.m3u8
-#EXTINF:-1 tvg-id="AlloCine.cm",Allo Cine (1080p)
-https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
-#EXTINF:-1 tvg-id="BalafonTV.cm",Balafon TV [Geo-blocked]
-https://broadcasting-channels.com:9044/hls/test.m3u8
-#EXTINF:-1 tvg-id="CAM10TV.cm",CAM 10 TV (720p)
-https://stream.it-innov.com/cam10tv/index.m3u8
-#EXTINF:-1 tvg-id="CRTVNews.cm",CRTV News (1080p)
-https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8
-#EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm",CRTV Sports and Entertainment (360p)
-#EXTVLCOPT:http-referrer=https://crtv.cm/live/crtv-sport
-https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
-#EXTINF:-1 tvg-id="ForYouTV.cm",For You TV
-https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8
-#EXTINF:-1 tvg-id="LauraDaveMediaTV.cm",Laura Dave Media TV (720p)
-https://streaming.lauradavemedia.com/ldm/index.m3u8
-#EXTINF:-1 tvg-id="PLEXTV.cm",PLEX TV (720p)
-http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8

@@ -1,8 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AlphaDigital.ug",Alpha Digital (480p)
+https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ArkTV.ug",Ark TV (1080p) [Not 24/7]
+https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="ArkTV.ug",Ark TV (576p)
 https://arktelevision.org/hlslive/test/test.m3u8
 #EXTINF:-1 tvg-id="ArkTV.ug",Ark TV (576p)
 https://webstreaming.viewmedia.tv/web_035/Stream/playlist.m3u8
+#EXTINF:-1 tvg-id="BBSTV.ug",BBS TV
+https://bbstv.ug/hls/ch01/index.m3u8
+#EXTINF:-1 tvg-id="BTV.ug",BTV (480p)
+https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
 #EXTINF:-1 tvg-id="BukeddeTV1.ug",Bukedde TV 1 (576p)
 https://stream.hydeinnovations.com/bukedde1flussonic/index.m3u8
 #EXTINF:-1 tvg-id="BukeddeTV2.ug",Bukedde TV 2 (576p) [Not 24/7]
@@ -11,16 +19,32 @@ https://stream.hydeinnovations.com/bukedde2flussonic/index.m3u8
 https://media.streambrothers.com:19360/8028/8028.m3u8
 #EXTINF:-1 tvg-id="DreamTV.ug",Dream TV (480p)
 http://128.199.114.2:8080/hls/stream.m3u8
+#EXTINF:-1 tvg-id="DreamTV.ug",Dream TV (480p)
+https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FORTTV.ug",Fort TV (480p)
 http://fort.co-works.org:8080/hls/live.stream.m3u8
-#EXTINF:-1 tvg-id="KingSolomonTV.ug",KSTV Uganda (480p)
+#EXTINF:-1 tvg-id="FORTTV.ug",FORT TV (480p)
+https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
+#EXTINF:-1 tvg-id="GloriousTimesTV.ug",Glorious Times TV (1080p)
+https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8
+#EXTINF:-1 tvg-id="KRCTV.ug",KRC TV
+https://channels.ad-ug.com/live/ch03/index.m3u8
+#EXTINF:-1 tvg-id="",KSTV Uganda (480p)
 https://readymedia.moderntv.cloud:8092/distribute/readymedia/KS_TV_stream_dc/5-20-hls/live.m3u8
+#EXTINF:-1 tvg-id="KTV.ug",KTV (1080p)
+https://stream.kingdommediaug.com/ktv/video.m3u8
 #EXTINF:-1 tvg-id="NBSTV.ug",NBS TV (480p)
 https://readymedia.moderntv.cloud:8092/distribute/readymedia/NBS_Live_stream_ze/5-20-hls/live.m3u8
 #EXTINF:-1 tvg-id="PraiseJesusTowerTV.ug",Praise Jesus Tower TV (480p)
 https://5d00db0e0fcd5.streamlock.net/7328/7328/playlist.m3u8
 #EXTINF:-1 tvg-id="SaltTV.ug",Salt TV (720p)
 https://salttelevision.com/memfs/d1b981f8-317d-4750-8eb0-1c116add469c.m3u8
+#EXTINF:-1 tvg-id="SparkTV.ug",Spark TV (1080p)
+https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8
+#EXTINF:-1 tvg-id="TayariWestTV.ug",Tayari West TV (1080p)
+https://stream.hydeinnovations.com/tarari-west/index.m3u8
+#EXTINF:-1 tvg-id="TooroTV.ug",Tooro TV (1080p)
+https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8
 #EXTINF:-1 tvg-id="TVEast.ug",TV East (720p)
 https://stream.hydeinnovations.com/boratv/index.m3u8
 #EXTINF:-1 tvg-id="TVWest.ug",TV West (720p)
@@ -31,27 +55,3 @@ https://ythls.armelin.one/channel/UCvTflPL_YBQdrHcKFI5xdYg.m3u8
 https://stream.hydeinnovations.com/urban-flussonic/index.m3u8
 #EXTINF:-1 tvg-id="WanLuoTV.ug",Wan Luo TV (576p)
 https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8
-#EXTINF:-1 tvg-id="AlphaDigital.ug",Alpha Digital (480p)
-https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ArkTV.ug",Ark TV (1080p) [Not 24/7]
-https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="BBSTV.ug",BBS TV
-https://bbstv.ug/hls/ch01/index.m3u8
-#EXTINF:-1 tvg-id="BTV.ug",BTV (480p)
-https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
-#EXTINF:-1 tvg-id="DreamTV.ug",Dream TV (480p)
-https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8
-#EXTINF:-1 tvg-id="FORTTV.ug",FORT TV (480p)
-https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
-#EXTINF:-1 tvg-id="GloriousTimesTV.ug",Glorious Times TV (1080p)
-https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8
-#EXTINF:-1 tvg-id="KRCTV.ug",KRC TV
-https://channels.ad-ug.com/live/ch03/index.m3u8
-#EXTINF:-1 tvg-id="KTV.ug",KTV (1080p)
-https://stream.kingdommediaug.com/ktv/video.m3u8
-#EXTINF:-1 tvg-id="SparkTV.ug",Spark TV (1080p)
-https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8
-#EXTINF:-1 tvg-id="TayariWestTV.ug",Tayari West TV (1080p)
-https://stream.hydeinnovations.com/tarari-west/index.m3u8
-#EXTINF:-1 tvg-id="TooroTV.ug",Tooro TV (1080p)
-https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8

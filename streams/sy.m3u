@@ -1,4 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AlSouriyaTV.sy",Al-Souriya TV (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
+#EXTINF:-1 tvg-id="AlalamNewsChannelSyria.sy",Alalam News Channel Syria (1080p)
+http://live2.alalam.ir/alalam.m3u8
+#EXTINF:-1 tvg-id="AlikhbariaSyria.sy",Alikhbaria Syria (1080p)
+http://185.9.2.18/chid_423/index.m3u8
+#EXTINF:-1 tvg-id="Althania.sy",Althania (1080p)
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HalabTodayTV.sy",Halab Today TV (1080p)
+https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="HalabTodayTV.sy",Halab Today TV (1080p)
+https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8
 #EXTINF:-1 tvg-id="LanaTV.lb",LTV (720p)
 https://eitc3.secure2.footprint.net/hls/LTV.m3u8
 #EXTINF:-1 tvg-id="LanaTV.lb",LTV (540p)
@@ -7,8 +19,14 @@ https://eitc3.secure2.footprint.net/hls/LTV2.m3u8
 https://eitc3.secure2.footprint.net/hls/LTV3.m3u8
 #EXTINF:-1 tvg-id="NourElSham.sy",Nour El-Sham (360p) [Not 24/7]
 http://vod.ortas.sy:1935/oLive/nour05042022/playlist.m3u8
+#EXTINF:-1 tvg-id="Prime.sy",Prime (1080p)
+https://cdn.bestream.io/prime/prime.m3u8
 #EXTINF:-1 tvg-id="RadioAlkulTV.sy",Radio Alkul TV (1080p) [Not 24/7]
 https://ffs.gulfsat.com/AlkulTV/video.m3u8
+#EXTINF:-1 tvg-id="RojavaTV.sy",Rojava TV (1080p)
+https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
+#EXTINF:-1 tvg-id="RonahiTV.sy",Ronahi TV (1080p)
+https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
 #EXTINF:-1 tvg-id="RonahiTV.sy",Ronahi TV (720p)
 https://ikomg1.s.llnwi.net/ronahi-tv/ronahi-tv.m3u8
 #EXTINF:-1 tvg-id="SamaTV.sy",Sama TV (578p) [Not 24/7]
@@ -23,35 +41,17 @@ https://shls-spacetoon-prod-dub.shahid.net/out/v1/6240b773a3f34cca95d119f9e76aec
 https://streams.spacetoon.com/live/stchannel/smil:livesmil.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SyriaDrama.sy",Syria Drama (360p) [Not 24/7]
 http://vod.ortas.sy:1935/oLive/drama05042022/playlist.m3u8
-#EXTINF:-1 tvg-id="SyrianSatelliteChannel.sy",Syria Satellite Channel (360p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Syria Satellite Channel (360p) [Not 24/7]
 http://vod.ortas.sy:1935/oLive/sat05042022/playlist.m3u8
+#EXTINF:-1 tvg-id="SyriaTV.sy",Syria TV (1080p)
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="SyriaTV.sy",Syria TV (1080p)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 #EXTINF:-1 tvg-id="SyrianEducationalTV.sy",Syrian Educational TV (360p) [Not 24/7]
 http://vod.ortas.sy:1935/oLive/sedu05042022/playlist.m3u8
 #EXTINF:-1 tvg-id="SyrianNewsChannel.sy",Syrian News Channel (360p) [Not 24/7]
 http://vod.alikhbaria.net:1935/oLive/snews05042022/playlist.m3u8
 #EXTINF:-1 tvg-id="SyrianNewsChannel.sy",Syrian News Channel (360p) [Not 24/7]
 http://vod.ortas.sy:1935/oLive/snews05042022/playlist.m3u8
-#EXTINF:-1 tvg-id="AlSouriyaTV.sy",Al-Souriya TV (1080p)
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
-#EXTINF:-1 tvg-id="AlalamNewsChannelSyria.sy",Alalam News Channel Syria (1080p)
-http://live2.alalam.ir/alalam.m3u8
-#EXTINF:-1 tvg-id="AlikhbariaSyria.sy",Alikhbaria Syria (1080p)
-http://185.9.2.18/chid_423/index.m3u8
-#EXTINF:-1 tvg-id="Althania.sy",Althania (1080p)
-https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="HalabTodayTV.sy",Halab Today TV (1080p)
-https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="HalabTodayTV.sy",Halab Today TV (1080p)
-https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8
-#EXTINF:-1 tvg-id="Prime.sy",Prime (1080p)
-https://cdn.bestream.io/prime/prime.m3u8
-#EXTINF:-1 tvg-id="RojavaTV.sy",Rojava TV (1080p)
-https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
-#EXTINF:-1 tvg-id="RonahiTV.sy",Ronahi TV (1080p)
-https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
-#EXTINF:-1 tvg-id="SyriaTV.sy",Syria TV (1080p)
-https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="SyriaTV.sy",Syria TV (1080p)
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 #EXTINF:-1 tvg-id="WelatTV.sy",Welat TV (1080i)
 https://stream.badinan.xyz/welat/tv/playlist.m3u8

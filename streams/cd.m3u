@@ -5,6 +5,8 @@ https://tv1.isi-broadcast.tech/10eme-tv/index.m3u8
 http://89.163.146.99/AMEN_TV/index.m3u8
 #EXTINF:-1 tvg-id="BOneTV.cd",B-One TV (480p)
 https://tv2.isi-broadcast.tech/ISI-BROADCAST/Bone-tv/index.m3u8
+#EXTINF:-1 tvg-id="BarakaTelevision.cd",Baraka Television (720p) [Not 24/7]
+https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8
 #EXTINF:-1 tvg-id="BossBrothersTV.cd",Boss Brothers TV (1080p)
 http://51.254.199.122:8080/bossbrothersTV/index.m3u8
 #EXTINF:-1 tvg-id="CCPVTelevision.cd",CCPV TV (1080p)
@@ -19,12 +21,18 @@ https://radio.congoplanet.com/Congo_Planet_TV_Pop.sdp/Congo_Planet_TV_Pop/playli
 https://tv2.isi-broadcast.tech/ISI-BROADCAST/DIGITAL-TV/index.m3u8
 #EXTINF:-1 tvg-id="EGGPROTV.cd",EGG PRO TV (720p)
 https://cdn.mycloudstream.io/hls/live/broadcast/mgshes9q/index.m3u8
+#EXTINF:-1 tvg-id="EspoirTV.cd",Espoir TV (720p)
+https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8
+#EXTINF:-1 tvg-id="EVITV.cd",EVI TV (720p)
+https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
 #EXTINF:-1 tvg-id="EVITV.cd",EVI TV (720p)
 https://stream.telepack.net/evitv/index.m3u8
 #EXTINF:-1 tvg-id="GeopolisTV.cd",Géopolis TV (240p)
 https://tv2.isi-broadcast.tech/ISI-BROADCAST/GeopoliceTV/index.m3u8
 #EXTINF:-1 tvg-id="KingTV.cd",King TV (544p)
 https://tv1.isi-broadcast.tech/KING_TV/index.m3u8
+#EXTINF:-1 tvg-id="LollywoodHDTV.cd",Lollywood HD TV
+https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
 #EXTINF:-1 tvg-id="MadiTV.cd",Madi TV (576p)
 https://tv1.isi-broadcast.tech/MADI-TV/index.m3u8
 #EXTINF:-1 tvg-id="MetanoiaTV.cd",Metanoia TV (720p)
@@ -43,6 +51,8 @@ https://tv2.isi-broadcast.tech/ISI-BROADCAST/PAROLETV/index.m3u8
 https://tv2.isi-broadcast.tech/ISI-BROADCAST/HDLIVE1/index.m3u8
 #EXTINF:-1 tvg-id="PSTVHD.cd",PSTV HD (480p) [Not 24/7]
 http://51.254.199.122:8080/PSTV/index.m3u8
+#EXTINF:-1 tvg-id="RLPROTV.cd",RL PRO TV (480p)
+https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8
 #EXTINF:-1 tvg-id="RLPROTV.cd",RL PRO TV (480p) [Not 24/7]
 https://rlprotv.vedge.infomaniak.com/livecast/ik:rlprotv/manifest.m3u8
 #EXTINF:-1 tvg-id="RTNC.cd",RTNC (540p)
@@ -55,13 +65,3 @@ https://tv2.isi-broadcast.tech/ISI-BROADCAST/TELE-50/index.m3u8
 https://tv1.isi-broadcast.tech/TOKOMI-WAPI/index.m3u8
 #EXTINF:-1 tvg-id="VeriteTV.uk",Vérité TV (720p) [Not 24/7]
 http://51.254.199.122:8080/veriteTV/index.m3u8
-#EXTINF:-1 tvg-id="BarakaTelevision.cd",Baraka Television (720p) [Not 24/7]
-https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8
-#EXTINF:-1 tvg-id="EspoirTV.cd",Espoir TV (720p)
-https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8
-#EXTINF:-1 tvg-id="EVITV.cd",EVI TV (720p)
-https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
-#EXTINF:-1 tvg-id="LollywoodHDTV.cd",Lollywood HD TV
-https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
-#EXTINF:-1 tvg-id="RLPROTV.cd",RL PRO TV (480p)
-https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8

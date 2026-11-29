@@ -1,52 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca",Qello Concerts by Stingray (1080p)
-https://lotus.stingray.com/manifest/qello-qello001-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayClassica.ca",Stingray Classica (1080p)
-https://lotus.stingray.com/manifest/classica-cla008-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayKaraoke.ca",Stingray Karaoke (1080p)
-https://lotus.stingray.com/manifest/karaoke-kar000-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayNaturescape.ca",Stingray Naturescape (1080p)
-https://lotus.stingray.com/manifest/naturescape-a003-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayClassicRock.ca",Stingray Classic Rock (1080p)
-https://lotus.stingray.com/manifest/ose-101ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayRockAlternative.ca",Stingray Rock Alternative (1080p)
-https://lotus.stingray.com/manifest/ose-102ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayPopAdult.ca",Stingray Pop Adult (1080p)
-https://lotus.stingray.com/manifest/ose-104ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayHitList.ca",Stingray Hit List (1080p)
-https://lotus.stingray.com/manifest/ose-107ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayHotCountry.ca",Stingray Hot Country (1080p)
-https://lotus.stingray.com/manifest/ose-108ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayFlashback70s.ca",Stingray Flashback 70s (1080p)
-https://lotus.stingray.com/manifest/ose-115ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayTheSpa.ca",Stingray The Spa (1080p)
-https://lotus.stingray.com/manifest/ose-122ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayEverything80s.ca",Stingray Remember the 80s (1080p)
-https://lotus.stingray.com/manifest/ose-128ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayUrbanBeat.ca",Stingray Urban Beat (1080p)
-https://lotus.stingray.com/manifest/ose-133ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingraySoulStorm.ca",Stingray Soul Storm (1080p)
-https://lotus.stingray.com/manifest/ose-134ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayEasyListening.ca",Stingray Easy Listening (1080p)
-https://lotus.stingray.com/manifest/ose-137ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingraySmoothJazz.ca",Stingray Smooth Jazz (1080p)
-https://lotus.stingray.com/manifest/ose-140ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayNothinBut90s.ca",Stingray Nothin' But 90s (1080p)
-https://lotus.stingray.com/manifest/ose-142ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayHolidayHits.ca",Stingray Holiday Hits (1080p)
-https://lotus.stingray.com/manifest/ose-155ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayTodaysLatinPop.ca",Stingray Today's Latin Pop (1080p)
-https://lotus.stingray.com/manifest/ose-190ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayCMusic.ca",Stingray CMusic (1080p)
-https://lotus.stingray.com/manifest/cmusic-cme004-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayTodaysKPop.ca",Stingray Today's KPOP (1080p)
-https://lotus.stingray.com/manifest/ose-317ads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayDJAZZ.ca",Stingray DJAZZ (1080p)
-https://lotus.stingray.com/manifest/djazz-djaads-montreal/live/master.m3u8
-#EXTINF:-1 tvg-id="StingrayRomanceLatino.ca",Stingray Romance Latino (1080p)
-https://lotus.stingray.com/manifest/ose-202ads-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="",Holidayscapes (1080p)
 https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8
+#EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca",Qello Concerts by Stingray (1080p)
+https://lotus.stingray.com/manifest/qello-qello001-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca",Qello Concerts by Stingray (1080p)
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Christian Hits (1080p)
@@ -54,13 +10,23 @@ https://lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-id="StingrayCityscapes.ca",Stingray Cityscapes (1080p)
 https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-id="StingrayClassicRock.ca",Stingray Classic Rock (1080p)
+https://lotus.stingray.com/manifest/ose-101ads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayClassicRock.ca",Stingray Classic Rock (1080p)
 https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayClassica.ca",Stingray Classica (1080p)
+https://lotus.stingray.com/manifest/classica-cla008-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayClassica.ca",Stingray Classica (1080p)
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayCMusic.ca",Stingray CMusic (1080p)
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Country Greats (1080p)
 https://lotus.stingray.com/manifest/ose-109ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayDJAZZ.ca",Stingray DJAZZ (1080p)
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayDJAZZ.ca",Stingray DJAZZ (1080p)
 https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayEasyListening.ca",Stingray Easy Listening (1080p)
+https://lotus.stingray.com/manifest/ose-137ads-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="StingrayEasyListening.ca",Stingray Easy Listening (1080p)
 https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Epoca Dorada Del Cine Mexicano (1080p)
@@ -71,6 +37,8 @@ https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-226ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Fado Classics (1080p)
 https://lotus.stingray.com/manifest/ose-346ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayFlashback70s.ca",Stingray Flashback 70s (1080p)
+https://lotus.stingray.com/manifest/ose-115ads-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="StingrayFlashback70s.ca",Stingray Flashback 70s (1080p)
 https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Franco Country (1080p)
@@ -86,7 +54,11 @@ https://lotus.stingray.com/manifest/ose-815ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-id="",Stingray Hip Hop R&B (1080p)
 https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayHitList.ca",Stingray Hit List (1080p)
+https://lotus.stingray.com/manifest/ose-107ads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayHitList.ca",Stingray Hit List (1080p)
 https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayHolidayHits.ca",Stingray Holiday Hits (1080p)
+https://lotus.stingray.com/manifest/ose-155ads-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="StingrayHolidayHits.ca",Stingray Holiday Hits (1080p)
 https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayHolidayscapes.ca",Stingray Holidayscapes (1080p)
@@ -94,11 +66,15 @@ https://d10cyxntpn0bwm.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="StingrayHolidayscapes.ca",Stingray Holidayscapes (1080p)
 https://lotus.stingray.com/manifest/holidayscapes-hol001ads_hol001-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayHotCountry.ca",Stingray Hot Country (1080p)
+https://lotus.stingray.com/manifest/ose-108ads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayHotCountry.ca",Stingray Hot Country (1080p)
 https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Italo Disco (1080p)
 https://lotus.stingray.com/manifest/ose-311ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayJukeboxOldies.ca",Stingray Jukebox Oldies (1080p)
 https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayKaraoke.ca",Stingray Karaoke (1080p)
+https://lotus.stingray.com/manifest/karaoke-kar000-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="StingrayKaraoke.ca",Stingray Karaoke (1080p)
 https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray le Palmares (1080p)
@@ -110,13 +86,19 @@ https://lotus.stingray.com/manifest/ose-204ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-id="",Stingray Music For Focus (1080p)
 https://lotus.stingray.com/manifest/ose-814ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayNaturescape.ca",Stingray Naturescape (1080p)
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayNaturescape.ca",Stingray Naturescape (1080p)
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Nostalgie (1080p)
 https://lotus.stingray.com/manifest/ose-014ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayNothinBut90s.ca",Stingray Nothin' But 90s (1080p)
+https://lotus.stingray.com/manifest/ose-142ads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayNothinBut90s.ca",Stingray Nothin' But 90s (1080p)
 https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Peaceful Piano (1080p)
 https://lotus.stingray.com/manifest/ose-807ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayPopAdult.ca",Stingray Pop Adult (1080p)
+https://lotus.stingray.com/manifest/ose-104ads-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="StingrayPopAdult.ca",Stingray Pop Adult (1080p)
 https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Pop Mexicano 80s (1080p)
@@ -124,11 +106,19 @@ https://lotus.stingray.com/manifest/ose-218ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-id="",Stingray Reggaeton (1080p)
 https://lotus.stingray.com/manifest/ose-176ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayEverything80s.ca",Stingray Remember the 80s (1080p)
+https://lotus.stingray.com/manifest/ose-128ads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayEverything80s.ca",Stingray Remember the 80s (1080p)
 https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayRockAlternative.ca",Stingray Rock Alternative (1080p)
+https://lotus.stingray.com/manifest/ose-102ads-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="StingrayRockAlternative.ca",Stingray Rock Alternative (1080p)
 https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayRomanceLatino.ca",Stingray Romance Latino (1080p)
+https://lotus.stingray.com/manifest/ose-202ads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayRomanceLatino.ca",Stingray Romance Latino (1080p)
 https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingraySmoothJazz.ca",Stingray Smooth Jazz (1080p)
+https://lotus.stingray.com/manifest/ose-140ads-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="StingraySmoothJazz.ca",Stingray Smooth Jazz (1080p)
 https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Soccer Anthems (1080p)
@@ -136,19 +126,29 @@ https://lotus.stingray.com/manifest/ose-347ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-id="",Stingray Soft Hits (1080p)
 https://lotus.stingray.com/manifest/ose-237ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingraySoulStorm.ca",Stingray Soul Storm (1080p)
+https://lotus.stingray.com/manifest/ose-134ads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingraySoulStorm.ca",Stingray Soul Storm (1080p)
 https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Souvenirs (1080p)
 https://lotus.stingray.com/manifest/ose-012ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Thai Pop (1080p)
 https://lotus.stingray.com/manifest/ose-314ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayTheSpa.ca",Stingray The Spa (1080p)
+https://lotus.stingray.com/manifest/ose-122ads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayTheSpa.ca",Stingray The Spa (1080p)
 https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray TikTok Radio (1080p)
 https://lotus.stingray.com/manifest/ose-185ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayTodaysKPop.ca",Stingray Today's KPOP (1080p)
+https://lotus.stingray.com/manifest/ose-317ads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayTodaysKPop.ca",Stingray Today's KPOP (1080p)
 https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayTodaysLatinPop.ca",Stingray Today's Latin Pop (1080p)
+https://lotus.stingray.com/manifest/ose-190ads-montreal/live/master.m3u8
+#EXTINF:-1 tvg-id="StingrayTodaysLatinPop.ca",Stingray Today's Latin Pop (1080p)
 https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="StingrayUrbanBeat.ca",Stingray Urban Beat (1080p)
+https://lotus.stingray.com/manifest/ose-133ads-montreal/live/master.m3u8
 #EXTINF:-1 tvg-id="",Stingray Y2K (1080p)
 https://lotus.stingray.com/manifest/ose-232ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="ZenLIFEbyStingray.ca",Stingray ZenLIFE (1080p)

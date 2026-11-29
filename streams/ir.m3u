@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="4UTV.tr",4U TV (720p)
 https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="247BoxTV.ir",247 Box TV
+https://hls.247box.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AbalfadhlTV.ir",Abalfadhl TV (720p)
 https://t.northtelecom.org/ABALFADHLTV.m3u8
 #EXTINF:-1 tvg-id="AFNTV.ir",AFN TV (720p) [Not 24/7]
@@ -11,6 +13,8 @@ https://af.ayas.ir/hls2/aiosport.m3u8
 https://af.ayas.ir/hls2/aiosport2.m3u8
 #EXTINF:-1 tvg-id="AlAlam.ir",Al Alam (360p) [Not 24/7]
 https://live2.alalam.ir/alalam.m3u8
+#EXTINF:-1 tvg-id="AlWilayah.ir",Al Wilayah (720p)
+https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 #EXTINF:-1 tvg-id="AlWilayah.ir",Al Wilayah (720p) [Not 24/7]
 https://alwilayah.tv/cdn/alwilayah_tv-manifest.m3u8
 #EXTINF:-1 tvg-id="AMGTV.ca",AMG TV (720p)
@@ -19,6 +23,8 @@ https://nl.livekadeh.com/hls2/AMG_src.m3u8
 https://live.asil.tv/asiltv/index.m3u8
 #EXTINF:-1 tvg-id="AssiratTV.ir",Assirat TV (700p)
 https://svs.itworkscdn.net/assiratvlive/assirat/playlist.m3u8
+#EXTINF:-1 tvg-id="AssiratTV.ir",Assirat TV (576p)
+https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 #EXTINF:-1 tvg-id="AVAFamily.ir",AVA Family (720p) [Not 24/7]
 https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AVASeries.ir",AVA Series (720p)
@@ -29,7 +35,7 @@ https://hls.avang.live/hls/stream.m3u8
 https://livestream.5centscdn.com/cls040318/b0d2763968fd0bdd2dc0d44ba2abf9ce.sdp/index.m3u8
 #EXTINF:-1 tvg-id="BravoFarsiTV.ir",Bravo Farsi TV (360p)
 https://bravoohls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="CafeTradeTV.us",Cafe Trade TV (720p)
+#EXTINF:-1 tvg-id="",Cafe Trade TV (720p)
 https://cafetradehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CaltexTV.ir",Caltex TV (720p) [Not 24/7]
 https://vid1.caltexmusic.com/hls/caltextv.m3u8
@@ -49,45 +55,45 @@ https://hls.erfanhalgheh.live/hls/stream.m3u8
 https://live.farsitv.us/live/stream.m3u8
 #EXTINF:-1 tvg-id="",FX TV Iran (720p)
 https://fxtvhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="GEMAcademy.ir",GEM Academy (480p)
+#EXTINF:-1 tvg-id="",GEM Academy (480p)
 https://hd.90minlive.online/live/gemacademy/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMBollywood.ir",GEM Bollywood (480p)
+#EXTINF:-1 tvg-id="",GEM Bollywood (480p)
 https://hd.90minlive.online/live/gemboll/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMClassic.ir",GEM Classic (480p)
+#EXTINF:-1 tvg-id="",GEM Classic (480p)
 https://hd.90minlive.online/live/gemclass/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMComedy.ir",GEM Comedy (576p)
+#EXTINF:-1 tvg-id="",GEM Comedy (576p)
 https://gg.hls2.xyz/live/IR+-+GEM+Comedy/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMDrama.ir",GEM Drama (480p)
+#EXTINF:-1 tvg-id="",GEM Drama (480p)
 https://hd.90minlive.online/live/gemdrama/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMDramaPlus.ir",GEM Drama + (1080p)
+#EXTINF:-1 tvg-id="",GEM Drama + (1080p)
 https://gg.hls2.xyz/live/IR+-+GEM+Drama+Plus/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMFilm.ir",GEM Film (480p)
+#EXTINF:-1 tvg-id="",GEM Film (480p)
 https://hd.90minlive.online/live/gemfilm/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMFit.ir",GEM Fit (480p)
+#EXTINF:-1 tvg-id="",GEM Fit (480p)
 https://hd.90minlive.online/live/gemfit/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMFood.ir",GEM Food (480p)
+#EXTINF:-1 tvg-id="",GEM Food (480p)
 https://hd.90minlive.online/live/gemfood/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMJunior.ir",GEM Junior (480p)
+#EXTINF:-1 tvg-id="",GEM Junior (480p)
 https://hd.90minlive.online/live/gemjunior/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMKids.ir",GEM Kids (480p)
+#EXTINF:-1 tvg-id="",GEM Kids (480p)
 https://hd.90minlive.online/live/gemkids/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMLatino.ir",GEM Latino (576p)
+#EXTINF:-1 tvg-id="",GEM Latino (576p)
 https://gg.hls2.xyz/live/IR+-+GEM+LATINO+TV/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMLife.ir",GEM Life (480p)
+#EXTINF:-1 tvg-id="",GEM Life (480p)
 https://hd.90minlive.online/live/gemlife/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMNature.ir",GEM Nature (1080p)
+#EXTINF:-1 tvg-id="",GEM Nature (1080p)
 https://gg.hls2.xyz/live/IR+-+Gem+Nature/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMProperty.ir",GEM Property (576p)
+#EXTINF:-1 tvg-id="",GEM Property (576p)
 https://gg.hls2.xyz/live/IR+-+GEM+Property/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMSeriesPlus.ir",GEM Series + (720p)
+#EXTINF:-1 tvg-id="",GEM Series + (720p)
 https://gg.hls2.xyz/live/IR+-+GEM+Series+Plus/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMTravel.ir",GEM Travel (480p)
+#EXTINF:-1 tvg-id="",GEM Travel (480p)
 https://hd.90minlive.online/live/gemtravel/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMTV.ir",GEM TV (480p)
+#EXTINF:-1 tvg-id="",GEM TV (480p)
 https://hd.90minlive.online/live/gemtv/playlist.m3u8
-#EXTINF:-1 tvg-id="GEMPlus.ir",GEM TV + (720p)
+#EXTINF:-1 tvg-id="",GEM TV + (720p)
 https://gg.hls2.xyz/live/IR+-+GEM+TV+Plus/playlist.m3u8
-#EXTINF:-1 tvg-id="HastiTV.ir",Hasti TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Hasti TV (1080p) [Not 24/7]
 https://live.hastitv.com/hls/livetv.m3u8
 #EXTINF:-1 tvg-id="HausaTV.ir",Hausa TV (432p)
 https://live1.presstv.ir/live/hausatvha/index.m3u8
@@ -103,14 +109,22 @@ https://hls.hodhod.live/hls/stream.m3u8
 https://icchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ICnet1.ca",ICnet 1 (720p) [Not 24/7]
 https://60ba7ef02e687.streamlock.net/ICNET/ngrp:my.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="iFilm2.ir",iFilm 2
+https://live.presstv.co.uk/hls/ifilm2.m3u8
 #EXTINF:-1 tvg-id="iFilm2.ir",iFilm 2 (480p)
 https://live1.presstv.ir/live/ifilm2.m3u8
+#EXTINF:-1 tvg-id="iFilmArabic.ir",iFilm Arabic
+https://live.presstv.co.uk/hls/ifilmar.m3u8
 #EXTINF:-1 tvg-id="iFilmArabic.ir",iFilm Arabic (720p) [Not 24/7]
 https://cdnlive.presstv.ir/cdnlive/smil:ifilmarcdn.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="iFilmArabic.ir",iFilm Arabic (720p) [Not 24/7]
 https://live1.presstv.ir/live/ifilmar.m3u8
+#EXTINF:-1 tvg-id="iFilmEnglish.ir",iFilm English
+https://live.presstv.co.uk/hls/ifilmen.m3u8
 #EXTINF:-1 tvg-id="iFilmEnglish.ir",iFilm English (480p)
 https://live1.presstv.ir/live/ifilmen.m3u8
+#EXTINF:-1 tvg-id="iFilmPersian.ir",iFilm Persian
+https://live.presstv.co.uk/hls/ifilmfa.m3u8
 #EXTINF:-1 tvg-id="iFilmPersian.ir",iFilm Persian (540p)
 https://live.aionet.ir/hls/ifilm/ifilm.m3u8
 #EXTINF:-1 tvg-id="IranBeauty.ir",Iran Beauty (720p) [Not 24/7]
@@ -119,7 +133,7 @@ http://51.210.199.57/hls/stream.m3u8
 http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
 #EXTINF:-1 tvg-id="IranPress.ir",Iran Press (480p) [Not 24/7]
 https://ip2stream.iranpress.com/hls/ip2.m3u8
-#EXTINF:-1 tvg-id="IraneFardaTV.us",IraneFarda TV (576p)
+#EXTINF:-1 tvg-id="",IraneFarda TV (576p)
 https://hls.iranfarda.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="IRIB1.ir",IRIB1 (720p)
 https://live.aionet.ir/hls/tv1/tv1.m3u8
@@ -129,7 +143,7 @@ https://live.aionet.ir/hls/tv2/tv2.m3u8
 https://af.ayas.ir/hls2/tv3.m3u8
 #EXTINF:-1 tvg-id="IRIB4.ir",IRIB4 (540p)
 https://live.aionet.ir/hls/tv4/tv4.m3u8
-#EXTINF:-1 tvg-id="IRIB5.ir",IRIB5 (540p)
+#EXTINF:-1 tvg-id="",IRIB5 (540p)
 https://live.aionet.ir/hls/tv5/tv5.m3u8
 #EXTINF:-1 tvg-id="AmouzeshTV.ir",IRIB Amouzesh (540p)
 https://live.aionet.ir/hls/amoozesh/amoozesh.m3u8
@@ -147,6 +161,8 @@ https://live.aionet.ir/hls/salamat/salamat.m3u8
 https://live.aionet.ir/hls/tamasha/tamasha.m3u8
 #EXTINF:-1 tvg-id="VarzeshTV.ir",IRIB Varzesh (1080p)
 https://live.aionet.ir/hls/varzesh/varzesh.m3u8
+#EXTINF:-1 tvg-id="IRINN.ir",IRINN (576p)
+http://185.9.2.18/chid_926/index.m3u8
 #EXTINF:-1 tvg-id="IRINN.ir",IRINN (540p)
 https://live.aionet.ir/hls/irinn/irinn.m3u8
 #EXTINF:-1 tvg-id="IRINN2.ir",IRINN 2 (576p) [Not 24/7]
@@ -155,7 +171,7 @@ https://lb-cdn.sepehrtv.ir/securelive3/irinn2sd/irinn2sd.m3u8
 https://irna-tv.icdndhcp.com/live/stream/index.m3u8
 #EXTINF:-1 tvg-id="TVITN.ir",ITN (720p) [Not 24/7]
 https://itnhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="JavananTV.us",Javanan TV (480p)
+#EXTINF:-1 tvg-id="",Javanan TV (480p)
 https://nl.livekadeh.com/hls2/javanantv.m3u8
 #EXTINF:-1 tvg-id="KanalJadid.uk",Kanal Jadid (720p)
 https://kjhls.wns.live/hls/stream.m3u8
@@ -171,19 +187,21 @@ http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
 https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="MTC.us",MTC (720p)
 https://mtchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="NationalIranianCongressTV.us",National Iranian Congress TV
+https://tv.iraniancongress.com/stream/tv.m3u8
 #EXTINF:-1 tvg-id="NegahTV.ir",Negah TV (720p)
 https://iptv.negahtv.com/negahtv/playlist.m3u8
-#EXTINF:-1 tvg-id="OmideIranTV.ir",Omide Iran (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Omide Iran (720p) [Not 24/7]
 https://oitnhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="OXIRTV.ir",OXIR TV (720p)
 https://hls.oxir.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="PayamJavanTV.ir",Payam Javan TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",Payam Javan TV (720p) [Not 24/7]
 https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="PayameArameshTV.us",Payame Aramesh TV (720p)
 https://hls.keshishhamid.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PayvandTV.ir",Payvand TV (720p) [Not 24/7]
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
-#EXTINF:-1 tvg-id="PBCTapeshTV.ir",PBC Tapesh TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="",PBC Tapesh TV (720p) [Not 24/7]
 https://iptv.tapesh.tv/tapesh/playlist.m3u8
 #EXTINF:-1 tvg-id="PersianBazaarTV.us",Persian Bazaar TV (720p)
 https://stream.persiantv1.com/ptv1/playlist.m3u8
@@ -191,12 +209,21 @@ https://stream.persiantv1.com/ptv1/playlist.m3u8
 https://pfilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PMCRoyale.ae",PMC Royale (720p) [Not 24/7]
 https://rohls.pmc.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PooyaTV.ir",Pooya TV
+https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="PressTV.ir",Press TV
+https://live.presstv.co.uk/hls/presstv.m3u8
 #EXTINF:-1 tvg-id="PressTV.ir",Press TV (720p)
 https://cdnlive.presstv.ir/cdnlive/smil:cdnlive.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PressTV.ir",Press TV (720p)
+#EXTVLCOPT:http-referrer=https://odysee.com/
+https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8
 #EXTINF:-1 tvg-id="PressTVFrench.ir",Press TV French (1080p)
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RanTVIsrael.il",Ran TV Israel (720p)
 https://streaminglive.co.il:3730/live/raniamranilive.m3u8
+#EXTINF:-1 tvg-id="RasoulallahTv.ir",RasoulallahTv (1080p)
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-id="",Sahar (480p)
 http://cdnlive.irib.ir/live-channels/smil:sahar3/playlist.m3u8
 #EXTINF:-1 tvg-id="SepanjTV.ir",Sepanj TV (720p) [Not 24/7]
@@ -225,36 +252,9 @@ http://51.210.227.134/hls/stream.m3u8
 https://nl.livekadeh.com/hls2/velayattv.m3u8
 #EXTINF:-1 tvg-id="VOX1.ir",VOX1 (720p) [Not 24/7]
 https://hls.vox1.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="YourTimeTV.ir",YourTime TV (720p) [Not 24/7]
-https://hls.yourtime.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="247BoxTV.ir",247 Box TV
-https://hls.247box.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AlWilayah.ir",Al Wilayah (720p)
-https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
-#EXTINF:-1 tvg-id="AssiratTV.ir",Assirat TV (576p)
-https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
-#EXTINF:-1 tvg-id="iFilm2.ir",iFilm 2
-https://live.presstv.co.uk/hls/ifilm2.m3u8
-#EXTINF:-1 tvg-id="iFilmArabic.ir",iFilm Arabic
-https://live.presstv.co.uk/hls/ifilmar.m3u8
-#EXTINF:-1 tvg-id="iFilmEnglish.ir",iFilm English
-https://live.presstv.co.uk/hls/ifilmen.m3u8
-#EXTINF:-1 tvg-id="iFilmPersian.ir",iFilm Persian
-https://live.presstv.co.uk/hls/ifilmfa.m3u8
-#EXTINF:-1 tvg-id="IRINN.ir",IRINN (576p)
-http://185.9.2.18/chid_926/index.m3u8
-#EXTINF:-1 tvg-id="NationalIranianCongressTV.us",National Iranian Congress TV
-https://tv.iraniancongress.com/stream/tv.m3u8
-#EXTINF:-1 tvg-id="PooyaTV.ir",Pooya TV
-https://tgn.bozztv.com/eshgtv-dvrfl05/gin-iribpooya/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="PressTV.ir",Press TV (720p)
-#EXTVLCOPT:http-referrer=https://odysee.com/
-https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8
-#EXTINF:-1 tvg-id="PressTV.ir",Press TV
-https://live.presstv.co.uk/hls/presstv.m3u8
-#EXTINF:-1 tvg-id="RasoulallahTv.ir",RasoulallahTv (1080p)
-https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
 #EXTINF:-1 tvg-id="WiseHumanTv.ir",WiseHumanTv (1080p)
 https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 #EXTINF:-1 tvg-id="YourTimeTV.ir",YourTime TV
 https://live.yourtime.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-id="YourTimeTV.ir",YourTime TV (720p) [Not 24/7]
+https://hls.yourtime.live/hls/stream.m3u8
