@@ -30,7 +30,7 @@ export class CategoryTable implements Table {
           category ? category.name : 'ZZ',
           category ? category.name : 'Undefined',
           logItem.count,
-          `<code>https://iptv-org.github.io/iptv/${logItem.filepath}</code>`
+          `<code>https://ott34.github.io/iptv/${logItem.filepath}</code>`
         ])
       })
 

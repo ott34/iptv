@@ -43,14 +43,14 @@ export class CountryTable implements Table {
             `${country.name}/${subdivision.name}`,
             `&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${subdivision.name}`,
             logItem.count,
-            `<code>https://iptv-org.github.io/iptv/${logItem.filepath}</code>`
+            `<code>https://ott34.github.io/iptv/${logItem.filepath}</code>`
           ])
         } else if (countryCode === 'INT') {
           data.add([
             'ZZ',
             '🌍 International',
             logItem.count,
-            `<code>https://iptv-org.github.io/iptv/${logItem.filepath}</code>`
+            `<code>https://ott34.github.io/iptv/${logItem.filepath}</code>`
           ])
         } else {
           const country = countries.first((country: Country) => country.code === countryCode)
@@ -58,7 +58,7 @@ export class CountryTable implements Table {
             country.name,
             `${country.flag} ${country.name}`,
             logItem.count,
-            `<code>https://iptv-org.github.io/iptv/${logItem.filepath}</code>`
+            `<code>https://ott34.github.io/iptv/${logItem.filepath}</code>`
           ])
         }
       })

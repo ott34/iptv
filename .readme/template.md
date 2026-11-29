@@ -1,4 +1,4 @@
-# IPTV [![update](https://github.com/iptv-org/iptv/actions/workflows/update.yml/badge.svg)](https://github.com/iptv-org/iptv/actions/workflows/update.yml)
+# IPTV [![update](https://github.com/ott34/iptv/actions/workflows/update.yml/badge.svg)](https://github.com/ott34/iptv/actions/workflows/update.yml)
 
 Collection of publicly available IPTV (Internet Protocol television) channels from all over the world.
 
@@ -20,7 +20,7 @@ Collection of publicly available IPTV (Internet Protocol television) channels fr
 
 Simply insert one of the links below into [any video player](https://github.com/iptv-org/awesome-iptv#apps) that supports live streaming and press _Open_.
 
-![VLC Network Panel](https://github.com/iptv-org/iptv/raw/master/.readme/preview.png)
+![VLC Network Panel](https://github.com/ott34/iptv/raw/master/.readme/preview.png)
 
 ## Playlists
 
@@ -31,13 +31,13 @@ There are several versions of playlists that differ in the way they are grouped.
 Playlist includes all known channels except adult channels.
 
 ```
-https://iptv-org.github.io/iptv/index.m3u
+https://ott34.github.io/iptv/index.m3u
 ```
 
 And here is the full version:
 
 ```
-https://iptv-org.github.io/iptv/index.nsfw.m3u
+https://ott34.github.io/iptv/index.nsfw.m3u
 ```
 
 ### Grouped by category
@@ -49,7 +49,7 @@ https://iptv-org.github.io/iptv/index.nsfw.m3u
 Playlist in which each channel has its _category_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.category.m3u
+https://ott34.github.io/iptv/index.category.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -68,7 +68,7 @@ Same thing, but split up into separate files:
 Playlist in which each channel has its _language_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.language.m3u
+https://ott34.github.io/iptv/index.language.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -87,7 +87,7 @@ Same thing, but split up into separate files:
 Playlist in which each channel has its _country_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.country.m3u
+https://ott34.github.io/iptv/index.country.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -106,7 +106,7 @@ Same thing, but split up into separate files:
 Playlist in which each channel has its _region_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.region.m3u
+https://ott34.github.io/iptv/index.region.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -152,11 +152,11 @@ And thank you to everyone who has already contributed!
 
 ### Contributors
 
-<a href="https://github.com/iptv-org/iptv/graphs/contributors"><img src="https://opencollective.com/iptv-org/contributors.svg?width=890" /></a>
+<a href="https://github.com/ott34/iptv/graphs/contributors"><img src="https://opencollective.com/iptv-org/contributors.svg?width=890" /></a>
 
 ## Legal
 
-No video files are stored in this repository. The repository simply contains user-submitted links to publicly available video stream URLs, which to the best of our knowledge have been intentionally made publicly by the copyright holders. If any links in these playlists infringe on your rights as a copyright holder, they may be removed by sending a [pull request](https://github.com/iptv-org/iptv/pulls) or opening an [issue](https://github.com/iptv-org/iptv/issues/new?assignees=freearhey&labels=removal+request&template=--removal-request.yml&title=Remove%3A+). However, note that we have **no control** over the destination of the link, and just removing the link from the playlist will not remove its contents from the web. Note that linking does not directly infringe copyright because no copy is made on the site providing the link, and thus this is **not** a valid reason to send a DMCA notice to GitHub. To remove this content from the web, you should contact the web host that's actually hosting the content (**not** GitHub, nor the maintainers of this repository).
+No video files are stored in this repository. The repository simply contains user-submitted links to publicly available video stream URLs, which to the best of our knowledge have been intentionally made publicly by the copyright holders. If any links in these playlists infringe on your rights as a copyright holder, they may be removed by sending a [pull request](https://github.com/ott34/iptv/pulls) or opening an [issue](https://github.com/ott34/iptv/issues/new?assignees=freearhey&labels=removal+request&template=--removal-request.yml&title=Remove%3A+). However, note that we have **no control** over the destination of the link, and just removing the link from the playlist will not remove its contents from the web. Note that linking does not directly infringe copyright because no copy is made on the site providing the link, and thus this is **not** a valid reason to send a DMCA notice to GitHub. To remove this content from the web, you should contact the web host that's actually hosting the content (**not** GitHub, nor the maintainers of this repository).
 
 ## License
 

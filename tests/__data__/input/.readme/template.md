@@ -30,13 +30,13 @@ There are several versions of playlists that differ in the way they are grouped.
 Playlist includes all known channels except adult channels.
 
 ```
-https://iptv-org.github.io/iptv/index.m3u
+https://ott34.github.io/iptv/index.m3u
 ```
 
 And here is the full version:
 
 ```
-https://iptv-org.github.io/iptv/index.nsfw.m3u
+https://ott34.github.io/iptv/index.nsfw.m3u
 ```
 
 ### Grouped by category
@@ -48,7 +48,7 @@ https://iptv-org.github.io/iptv/index.nsfw.m3u
 Playlist in which each channel has its _category_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.category.m3u
+https://ott34.github.io/iptv/index.category.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -67,7 +67,7 @@ Same thing, but split up into separate files:
 Playlist in which each channel has its _language_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.language.m3u
+https://ott34.github.io/iptv/index.language.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -86,7 +86,7 @@ Same thing, but split up into separate files:
 Playlist in which each channel has its _country_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.country.m3u
+https://ott34.github.io/iptv/index.country.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -105,7 +105,7 @@ Same thing, but split up into separate files:
 Playlist in which each channel has its _region_ as a group title:
 
 ```
-https://iptv-org.github.io/iptv/index.region.m3u
+https://ott34.github.io/iptv/index.region.m3u
 ```
 
 Same thing, but split up into separate files:
